@@ -22,8 +22,8 @@ def find(r):
     if r.get('match'):
         hit=[p for p in cands if all(w in p['n'] for w in r['match'].split())]
         return hit[0]['id'] if hit else None
-def me(ga):
-    ash=ga.get('ash',7); nfe=max(0,100-ga['p']-ga['f']-ga.get('fi',0)-ga.get('m',10)-ash)
+def me(ga,wet=False):
+    ash=ga.get('ash',2 if wet else 7); nfe=max(0,100-ga['p']-ga['f']-ga.get('fi',0)-ga.get('m',10)-ash)
     return round(10*(3.5*ga['p']+8.5*ga['f']+3.5*nfe))
 by={}
 miss=[]
@@ -40,8 +40,8 @@ for sid,rs in by.items():
         if not r.get('ga'): return {'nut':None,'set':({'k100':round(r['kcal_kg']/10,1)} if r.get('f')=='wet' else {'kcal':r['kcal_kg']})|{'ks':'o'},'flavor':r.get('flavor')}
         nut={'t':'t' if ('皇家' in r['brand'] or 'Hill' in r['brand']) else 'g','stage':st,'ga':r['ga'],'src':r['sources'][0]['url'] if r['sources'] else ''}
         if r.get('ingredients'): nut['ing']=r['ingredients']
-        if r.get('ingredients') and '皇家' in r['brand']: nut['full']=1
-        k=r.get('kcal_kg'); kk=k if k else me(r['ga']); ks='o' if k else 'c'
+        if r.get('ingredients') and '皇家' in r['brand'] and not r.get('ing_partial'): nut['full']=1
+        k=r.get('kcal_kg'); kk=k if k else me(r['ga'],r.get('f')=='wet'); ks='o' if k else 'c'
         s={'k100':round(kk/10,1),'ks':ks} if r.get('f')=='wet' else {'kcal':kk,'ks':ks}
         pr={'禽肉':'雞','魚':'魚'}.get(r.get('protein_source'),'綜合')
         s.update(pr=pr)

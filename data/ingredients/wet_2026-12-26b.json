@@ -1,0 +1,3571 @@
+[
+ {
+  "site_id": "p15662218",
+  "f": "wet",
+  "brand": "ROYAL 法國皇家",
+  "line": "AIRLIFT 主食罐",
+  "flavor": "貪嘴成貓 AP40C",
+  "protein_source": "綜合",
+  "stage": "adult",
+  "ga": {
+   "p": 9.4,
+   "f": 2.6,
+   "fi": 1,
+   "ash": 1.5,
+   "m": 82,
+   "tau": 0.07
+  },
+  "kcal_kg": 729.4,
+  "ingredients": [
+   "肉及其相關產品",
+   "穀類",
+   "油及脂肪",
+   "蔬菜類相關產品",
+   "礦物質",
+   "蔬菜"
+  ],
+  "sources": [
+   {
+    "url": "https://www.royalcanin.com/tw/cats/products/retail-products/appetite-control-airlift-mousse-1607",
+    "date": "2026-12-26"
+   },
+   {
+    "url": "https://shop.petpark.com.tw/wp020918",
+    "date": "2026-12-26",
+    "use": "牛磺酸"
+   }
+  ],
+  "status": "verified",
+  "keep_other": false,
+  "ing_partial": true
+ },
+ {
+  "site_id": "p15662218",
+  "f": "wet",
+  "brand": "ROYAL 法國皇家",
+  "line": "AIRLIFT 主食罐",
+  "flavor": "體重控制成貓 L40C",
+  "protein_source": "綜合",
+  "stage": "adult",
+  "ga": {
+   "p": 10,
+   "f": 2.8,
+   "fi": 1,
+   "ash": 1.5,
+   "m": 82,
+   "tau": 0.07
+  },
+  "kcal_kg": 741.2,
+  "ingredients": [
+   "肉及其相關產品",
+   "穀類",
+   "油及脂肪",
+   "蔬菜類相關產品",
+   "礦物質",
+   "蔬菜"
+  ],
+  "sources": [
+   {
+    "url": "https://www.royalcanin.com/tw/cats/products/retail-products/light-weight-care-airlift-mousse-1606",
+    "date": "2026-12-26"
+   },
+   {
+    "url": "https://shop.petpark.com.tw/wp020917",
+    "date": "2026-12-26",
+    "use": "牛磺酸"
+   }
+  ],
+  "status": "verified",
+  "keep_other": false,
+  "ing_partial": true
+ },
+ {
+  "site_id": "p15662218",
+  "f": "wet",
+  "brand": "ROYAL 法國皇家",
+  "line": "AIRLIFT 主食罐",
+  "flavor": "腸胃保健成貓 S33C",
+  "protein_source": "綜合",
+  "stage": "adult",
+  "ga": {
+   "p": 9.2,
+   "f": 4,
+   "fi": 0.8,
+   "ash": 1.9,
+   "m": 80,
+   "tau": 0.08
+  },
+  "kcal_kg": 858.8,
+  "ingredients": [
+   "肉及其相關產品",
+   "穀類",
+   "油及脂肪",
+   "礦物質",
+   "蔬菜",
+   "蔬菜類相關產品"
+  ],
+  "sources": [
+   {
+    "url": "https://www.royalcanin.com/tw/cats/products/retail-products/digestive-care-airlift-mousse-1613",
+    "date": "2026-12-26"
+   },
+   {
+    "url": "https://shop.petpark.com.tw/wp020916",
+    "date": "2026-12-26",
+    "use": "牛磺酸"
+   }
+  ],
+  "status": "verified",
+  "keep_other": false,
+  "ing_partial": true
+ },
+ {
+  "site_id": "p15662218",
+  "f": "wet",
+  "brand": "ROYAL 法國皇家",
+  "line": "AIRLIFT 主食罐",
+  "flavor": "老貓11+歲 A11C",
+  "protein_source": "綜合",
+  "stage": "adult",
+  "ga": {
+   "p": 10,
+   "f": 4.6,
+   "fi": 0.5,
+   "ash": 1.6,
+   "m": 79,
+   "tau": 0.12
+  },
+  "kcal_kg": 952.9,
+  "ingredients": [
+   "肉及其相關產品",
+   "穀類",
+   "油及脂肪",
+   "蔬菜",
+   "礦物質",
+   "蔬菜類相關產品",
+   "酵母",
+   "多種醣類營養素"
+  ],
+  "sources": [
+   {
+    "url": "https://www.royalcanin.com/tw/cats/products/retail-products/ageing-11%2b-ultra-soft-mousse-8074",
+    "date": "2026-12-26"
+   },
+   {
+    "url": "https://shop.petpark.com.tw/wp020914",
+    "date": "2026-12-26",
+    "use": "牛磺酸"
+   }
+  ],
+  "status": "verified",
+  "keep_other": false,
+  "ing_partial": true
+ },
+ {
+  "site_id": "p15662218",
+  "f": "wet",
+  "brand": "ROYAL 法國皇家",
+  "line": "AIRLIFT 主食罐",
+  "flavor": "老貓15+歲 A15C",
+  "protein_source": "綜合",
+  "stage": "adult",
+  "ga": {
+   "p": 9.9,
+   "f": 5.9,
+   "fi": 0.6,
+   "ash": 1.8,
+   "m": 77,
+   "tau": 0.13
+  },
+  "kcal_kg": 1070.6,
+  "ingredients": [
+   "肉及其相關產品",
+   "穀類",
+   "油及脂肪",
+   "礦物質",
+   "蔬菜",
+   "蔬菜類相關產品",
+   "酵母",
+   "多種醣類營養素"
+  ],
+  "sources": [
+   {
+    "url": "https://www.royalcanin.com/tw/cats/products/retail-products/fhn-ageing-15%2b-mousse-in-can-8077",
+    "date": "2026-12-26"
+   },
+   {
+    "url": "https://shop.petpark.com.tw/wp020915",
+    "date": "2026-12-26",
+    "use": "牛磺酸"
+   }
+  ],
+  "status": "verified",
+  "keep_other": false,
+  "ing_partial": true
+ },
+ {
+  "site_id": "p15751602",
+  "f": "wet",
+  "brand": "ROYAL 法國皇家",
+  "line": "AIRLIFT 主食罐",
+  "flavor": "貪嘴成貓 AP40C",
+  "protein_source": "綜合",
+  "stage": "adult",
+  "ga": {
+   "p": 9.4,
+   "f": 2.6,
+   "fi": 1,
+   "ash": 1.5,
+   "m": 82,
+   "tau": 0.07
+  },
+  "kcal_kg": 729.4,
+  "ingredients": [
+   "肉及其相關產品",
+   "穀類",
+   "油及脂肪",
+   "蔬菜類相關產品",
+   "礦物質",
+   "蔬菜"
+  ],
+  "sources": [
+   {
+    "url": "https://www.royalcanin.com/tw/cats/products/retail-products/appetite-control-airlift-mousse-1607",
+    "date": "2026-12-26"
+   },
+   {
+    "url": "https://shop.petpark.com.tw/wp020918",
+    "date": "2026-12-26",
+    "use": "牛磺酸"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true,
+  "ing_partial": true
+ },
+ {
+  "site_id": "p15751602",
+  "f": "wet",
+  "brand": "ROYAL 法國皇家",
+  "line": "AIRLIFT 主食罐",
+  "flavor": "體重控制成貓 L40C",
+  "protein_source": "綜合",
+  "stage": "adult",
+  "ga": {
+   "p": 10,
+   "f": 2.8,
+   "fi": 1,
+   "ash": 1.5,
+   "m": 82,
+   "tau": 0.07
+  },
+  "kcal_kg": 741.2,
+  "ingredients": [
+   "肉及其相關產品",
+   "穀類",
+   "油及脂肪",
+   "蔬菜類相關產品",
+   "礦物質",
+   "蔬菜"
+  ],
+  "sources": [
+   {
+    "url": "https://www.royalcanin.com/tw/cats/products/retail-products/light-weight-care-airlift-mousse-1606",
+    "date": "2026-12-26"
+   },
+   {
+    "url": "https://shop.petpark.com.tw/wp020917",
+    "date": "2026-12-26",
+    "use": "牛磺酸"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true,
+  "ing_partial": true
+ },
+ {
+  "site_id": "p15751602",
+  "f": "wet",
+  "brand": "ROYAL 法國皇家",
+  "line": "AIRLIFT 主食罐",
+  "flavor": "腸胃保健成貓 S33C",
+  "protein_source": "綜合",
+  "stage": "adult",
+  "ga": {
+   "p": 9.2,
+   "f": 4,
+   "fi": 0.8,
+   "ash": 1.9,
+   "m": 80,
+   "tau": 0.08
+  },
+  "kcal_kg": 858.8,
+  "ingredients": [
+   "肉及其相關產品",
+   "穀類",
+   "油及脂肪",
+   "礦物質",
+   "蔬菜",
+   "蔬菜類相關產品"
+  ],
+  "sources": [
+   {
+    "url": "https://www.royalcanin.com/tw/cats/products/retail-products/digestive-care-airlift-mousse-1613",
+    "date": "2026-12-26"
+   },
+   {
+    "url": "https://shop.petpark.com.tw/wp020916",
+    "date": "2026-12-26",
+    "use": "牛磺酸"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true,
+  "ing_partial": true
+ },
+ {
+  "site_id": "p15751602",
+  "f": "wet",
+  "brand": "ROYAL 法國皇家",
+  "line": "AIRLIFT 主食罐",
+  "flavor": "老貓11+歲 A11C",
+  "protein_source": "綜合",
+  "stage": "adult",
+  "ga": {
+   "p": 10,
+   "f": 4.6,
+   "fi": 0.5,
+   "ash": 1.6,
+   "m": 79,
+   "tau": 0.12
+  },
+  "kcal_kg": 952.9,
+  "ingredients": [
+   "肉及其相關產品",
+   "穀類",
+   "油及脂肪",
+   "蔬菜",
+   "礦物質",
+   "蔬菜類相關產品",
+   "酵母",
+   "多種醣類營養素"
+  ],
+  "sources": [
+   {
+    "url": "https://www.royalcanin.com/tw/cats/products/retail-products/ageing-11%2b-ultra-soft-mousse-8074",
+    "date": "2026-12-26"
+   },
+   {
+    "url": "https://shop.petpark.com.tw/wp020914",
+    "date": "2026-12-26",
+    "use": "牛磺酸"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true,
+  "ing_partial": true
+ },
+ {
+  "site_id": "p15751602",
+  "f": "wet",
+  "brand": "ROYAL 法國皇家",
+  "line": "AIRLIFT 主食罐",
+  "flavor": "老貓15+歲 A15C",
+  "protein_source": "綜合",
+  "stage": "adult",
+  "ga": {
+   "p": 9.9,
+   "f": 5.9,
+   "fi": 0.6,
+   "ash": 1.8,
+   "m": 77,
+   "tau": 0.13
+  },
+  "kcal_kg": 1070.6,
+  "ingredients": [
+   "肉及其相關產品",
+   "穀類",
+   "油及脂肪",
+   "礦物質",
+   "蔬菜",
+   "蔬菜類相關產品",
+   "酵母",
+   "多種醣類營養素"
+  ],
+  "sources": [
+   {
+    "url": "https://www.royalcanin.com/tw/cats/products/retail-products/fhn-ageing-15%2b-mousse-in-can-8077",
+    "date": "2026-12-26"
+   },
+   {
+    "url": "https://shop.petpark.com.tw/wp020915",
+    "date": "2026-12-26",
+    "use": "牛磺酸"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true,
+  "ing_partial": true
+ },
+ {
+  "site_id": "p14286833",
+  "f": "wet",
+  "brand": "ROYAL 法國皇家",
+  "line": "室內成貓 IN27W",
+  "flavor": "單一配方",
+  "protein_source": "綜合",
+  "stage": "adult",
+  "ga": {
+   "p": 9.7,
+   "f": 3.3,
+   "fi": 0.9,
+   "ash": 1.8,
+   "m": 80.6,
+   "tau": 0.1
+  },
+  "kcal_kg": null,
+  "ingredients": [
+   "肉及相關產品",
+   "穀物",
+   "蔬菜纖維",
+   "礦物質",
+   "油脂",
+   "酵母"
+  ],
+  "sources": [
+   {
+    "url": "https://www.royalcanin.com/tw/cats/products/retail-products/indoor-sterilized-morsels-in-gravy-1278",
+    "date": "2026-12-26"
+   },
+   {
+    "url": "https://shop.petpark.com.tw/20770259",
+    "date": "2026-12-26",
+    "use": "牛磺酸"
+   }
+  ],
+  "status": "verified",
+  "keep_other": false,
+  "ing_partial": true
+ },
+ {
+  "site_id": "p14286864",
+  "f": "wet",
+  "brand": "ROYAL 法國皇家",
+  "line": "室內熟齡貓 IN+7W",
+  "flavor": "單一配方",
+  "protein_source": "綜合",
+  "stage": "adult",
+  "ga": {
+   "p": 10.4,
+   "f": 2.8,
+   "fi": 0.8,
+   "ash": 1.6,
+   "m": 80.7,
+   "tau": 0.11
+  },
+  "kcal_kg": null,
+  "ingredients": [
+   "肉及相關產品",
+   "穀物",
+   "蔬菜纖維",
+   "礦物質",
+   "油脂",
+   "多醣類",
+   "軟骨素"
+  ],
+  "sources": [
+   {
+    "url": "https://www.royalcanin.com/tw/cats/products/retail-products/indoor-sterilized-7%2b-morsels-in-gravy-1305",
+    "date": "2026-12-26"
+   },
+   {
+    "url": "https://shop.petpark.com.tw/20770266",
+    "date": "2026-12-26",
+    "use": "牛磺酸"
+   }
+  ],
+  "status": "verified",
+  "keep_other": false,
+  "ing_partial": true,
+  "note": "官網未直接列水分，由標示的 NFE 3.7% 反推"
+ },
+ {
+  "site_id": "p14286878",
+  "f": "wet",
+  "brand": "ROYAL 法國皇家",
+  "line": "絕育成貓 S37W",
+  "flavor": "單一配方",
+  "protein_source": "綜合",
+  "stage": "adult",
+  "ga": {
+   "p": 8.9,
+   "f": 2.6,
+   "fi": 1.4,
+   "ash": 1.5,
+   "m": 81
+  },
+  "kcal_kg": null,
+  "ingredients": [
+   "肉及相關產品",
+   "穀物",
+   "蔬菜纖維",
+   "礦物質",
+   "酵母"
+  ],
+  "sources": [
+   {
+    "url": "https://www.royalcanin.com/tw/cats/products/retail-products/sterilised-gravy-4095",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": false,
+  "ing_partial": true
+ },
+ {
+  "site_id": "p14286879",
+  "f": "wet",
+  "brand": "ROYAL 法國皇家",
+  "line": "亮毛成貓 HS33W",
+  "flavor": "單一配方",
+  "protein_source": "綜合",
+  "stage": "adult",
+  "ga": {
+   "p": 12,
+   "f": 3.7,
+   "fi": 0.9,
+   "ash": 1.6,
+   "m": 77.5
+  },
+  "kcal_kg": null,
+  "ingredients": [
+   "肉及相關產品",
+   "魚及魚肉相關產品",
+   "穀物",
+   "礦物質",
+   "油脂",
+   "蔬菜纖維",
+   "植物蛋白萃取",
+   "酵母"
+  ],
+  "sources": [
+   {
+    "url": "https://www.royalcanin.com/tw/cats/products/retail-products/intense-beauty-gravy-4071",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": false,
+  "ing_partial": true
+ },
+ {
+  "site_id": "p15009394",
+  "f": "wet",
+  "brand": "ROYAL 法國皇家",
+  "line": "老貓11+歲 A30+11W",
+  "flavor": "單一配方",
+  "protein_source": "綜合",
+  "stage": "adult",
+  "ga": {
+   "p": 9.6,
+   "f": 4,
+   "fi": 0.5,
+   "ash": 1.4,
+   "m": 80.7,
+   "tau": 0.11
+  },
+  "kcal_kg": null,
+  "ingredients": [
+   "肉及其相關產品",
+   "穀類",
+   "植物蛋白萃取",
+   "植物性衍生物",
+   "油脂",
+   "礦物質",
+   "蔬菜",
+   "酵母",
+   "多種醣類營養素"
+  ],
+  "sources": [
+   {
+    "url": "https://www.royalcanin.com/tw/cats/products/retail-products/ageing-11%2b-chunks-in-gravy-4082",
+    "date": "2026-12-26"
+   },
+   {
+    "url": "https://shop.petpark.com.tw/wp018898",
+    "date": "2026-12-26",
+    "use": "牛磺酸"
+   }
+  ],
+  "status": "verified",
+  "keep_other": false,
+  "ing_partial": true
+ },
+ {
+  "site_id": "p15009395",
+  "f": "wet",
+  "brand": "ROYAL 法國皇家",
+  "line": "老貓15+歲 A30+15W",
+  "flavor": "單一配方",
+  "protein_source": "綜合",
+  "stage": "adult",
+  "ga": {
+   "p": 9.6,
+   "f": 4.5,
+   "fi": 0.4,
+   "ash": 1.4,
+   "m": 79.1,
+   "tau": 0.12
+  },
+  "kcal_kg": null,
+  "ingredients": [
+   "肉及其相關產品（豬肉、家禽）",
+   "穀類",
+   "葵花籽油",
+   "礦物質",
+   "粉狀纖維素",
+   "藻油",
+   "胺基酸",
+   "維生素",
+   "番茄粉",
+   "魚油",
+   "增稠膠",
+   "酵母",
+   "琉璃苣油",
+   "葡萄糖胺",
+   "金盞花",
+   "果寡糖",
+   "水解豬肉軟骨"
+  ],
+  "sources": [
+   {
+    "url": "https://www.royalcanin.com/tw/cats/products/retail-products/ageing-15%2b-chunks-in-gravy-8076",
+    "date": "2026-12-26"
+   },
+   {
+    "url": "https://shop.petpark.com.tw/wp018899",
+    "date": "2026-12-26",
+    "use": "牛磺酸"
+   }
+  ],
+  "status": "verified",
+  "keep_other": false,
+  "ing_partial": true
+ },
+ {
+  "site_id": "p13658258",
+  "f": "wet",
+  "brand": "PAW PAW LAND 肉球世界",
+  "line": "南極磷蝦大肉包 45g",
+  "flavor": "雞肉蔓越莓",
+  "protein_source": "禽肉",
+  "stage": "all",
+  "ga": {
+   "p": 10.7,
+   "f": 4.8,
+   "ash": 1.3,
+   "m": 82.1,
+   "o3": 0.111,
+   "o6": 0.417
+  },
+  "kcal_kg": 904.0,
+  "ingredients": [
+   "雞肉",
+   "雞肝",
+   "雞心",
+   "磷蝦油",
+   "磷蝦粉",
+   "水",
+   "蛋黃",
+   "蔓越莓",
+   "綜合礦物質(鈣、鎂、磷、鉀、鐵、鈉、鋅、銅、碘)",
+   "綜合維生素(A、D、E、C、B1、B2、B6、B12泛酸、葉酸、生物素、菸鹼酸)牛磺酸",
+   "碳酸鈣",
+   "酵母粉",
+   "魚水解蛋白",
+   "綜合蔬菜",
+   "洋車前子"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp011972",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p13678063",
+  "f": "wet",
+  "brand": "PAW PAW LAND 肉球世界",
+  "line": "南極磷蝦大肉包 45g",
+  "flavor": "雞肉蔓越莓",
+  "protein_source": "禽肉",
+  "stage": "all",
+  "ga": {
+   "p": 10.7,
+   "f": 4.8,
+   "ash": 1.3,
+   "m": 82.1,
+   "o3": 0.111,
+   "o6": 0.417
+  },
+  "kcal_kg": 904.0,
+  "ingredients": [
+   "雞肉",
+   "雞肝",
+   "雞心",
+   "磷蝦油",
+   "磷蝦粉",
+   "水",
+   "蛋黃",
+   "蔓越莓",
+   "綜合礦物質(鈣、鎂、磷、鉀、鐵、鈉、鋅、銅、碘)",
+   "綜合維生素(A、D、E、C、B1、B2、B6、B12泛酸、葉酸、生物素、菸鹼酸)牛磺酸",
+   "碳酸鈣",
+   "酵母粉",
+   "魚水解蛋白",
+   "綜合蔬菜",
+   "洋車前子"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp011972",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p13781770",
+  "f": "wet",
+  "brand": "PAW PAW LAND 肉球世界",
+  "line": "南極磷蝦重磅大肉包 185g",
+  "flavor": "雞鮭牛磺酸",
+  "protein_source": "綜合",
+  "stage": "all",
+  "ga": {
+   "p": 8.9,
+   "f": 7.2,
+   "fi": 0.1,
+   "ash": 1.2,
+   "m": 80.9,
+   "ca": 0.13,
+   "ph": 0.09,
+   "tau": 0.25
+  },
+  "kcal_kg": 978.0,
+  "ingredients": [
+   "水",
+   "雞肉",
+   "雞肝",
+   "鮭魚",
+   "雞心",
+   "南極磷蝦油",
+   "綜合礦物質(鈣鎂,磷鉀,鐵,鈉,鋅,銅,碘)",
+   "蛋黃粉",
+   "南極磷蝦粉",
+   "碳酸鈣",
+   "蒟蒻粉",
+   "牛磺酸",
+   "酵母粉",
+   "羧甲基纖維素",
+   "綜合B群",
+   "魚水解蛋白",
+   "洋車前子",
+   "蔬菜粉"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp011985",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p14314696",
+  "f": "wet",
+  "brand": "PAW PAW LAND 肉球世界",
+  "line": "補水炸彈主食餐包",
+  "flavor": "雞鮪褐藻",
+  "protein_source": "綜合",
+  "stage": "all",
+  "ga": {
+   "p": 10.6,
+   "f": 4.1,
+   "ash": 1.4,
+   "m": 82.9,
+   "ca": 0.27,
+   "ph": 0.228,
+   "o3": 0.24,
+   "o6": 0.79
+  },
+  "kcal_kg": 833.0,
+  "ingredients": [
+   "鮪魚",
+   "雞肉",
+   "雞肝",
+   "雞心",
+   "磷蝦油",
+   "泰山純水",
+   "蛋黃",
+   "褐藻",
+   "綜合礦物質(鈣,鐄磷鉀鐡鈉鋅銅,碘)",
+   "綜合維生素(A,D,E,C,B1,B2,B6,B12泛酸,葉酸,生物素,菸鹼酸)",
+   "魚水解蛋白",
+   "牛磺酸",
+   "海藻鈣",
+   "洋車前子",
+   "綜合蔬菜",
+   "酵母粉"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp015718",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p10929776",
+  "f": "wet",
+  "brand": "PAW PAW LAND 肉球世界",
+  "line": "鮮味大絲 肉絲主食罐",
+  "flavor": "雞絲蟹肉",
+  "protein_source": "綜合",
+  "stage": "all",
+  "ga": {
+   "p": 13.9,
+   "f": 4.2,
+   "fi": 0.1,
+   "ash": 1.1,
+   "m": 80.2
+  },
+  "kcal_kg": 958.0,
+  "ingredients": [
+   "雞肉絲",
+   "蟹腳肉",
+   "雞油",
+   "磷蝦",
+   "蛋黃",
+   "魚油",
+   "海帶芽",
+   "綜合維生素",
+   "魚水解蛋白",
+   "綜合礦物質",
+   "牛磺酸",
+   "碳酸鈣",
+   "洋車前子",
+   "酵母精萃",
+   "蒟蒻",
+   "蔗糖酯"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp004799",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p10929776",
+  "f": "wet",
+  "brand": "PAW PAW LAND 肉球世界",
+  "line": "鮮味大絲 肉絲主食罐",
+  "flavor": "鮪魚絲",
+  "protein_source": "魚",
+  "stage": "all",
+  "ga": {
+   "p": 13.6,
+   "f": 3.3,
+   "fi": 0.1,
+   "ash": 1.1,
+   "m": 81.6
+  },
+  "kcal_kg": 857.0,
+  "ingredients": [
+   "鮪魚絲",
+   "雞油",
+   "魚油",
+   "磷蝦",
+   "海帶芽",
+   "綜合維生素",
+   "魚水解蛋白",
+   "綜合礦物質",
+   "牛磺酸",
+   "碳酸鈣",
+   "蛋黃",
+   "洋車前子",
+   "酵母精萃",
+   "蒟蒻",
+   "蔗糖酯"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp004800",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p13395507",
+  "f": "wet",
+  "brand": "MonPetit 貓倍麗",
+  "line": "美國經典主食罐",
+  "flavor": "香烤嫩雞",
+  "protein_source": "綜合",
+  "stage": null,
+  "ga": {
+   "p": 11,
+   "f": 2,
+   "fi": 1.5,
+   "ash": 3,
+   "m": 80
+  },
+  "kcal_kg": 850,
+  "ingredients": [
+   "豬（豬肝、豬肉副產物）",
+   "雞湯",
+   "雞肉",
+   "家禽副產物（雞、火雞）",
+   "小麥麩質",
+   "香料",
+   "大豆蛋白",
+   "增稠劑",
+   "礦物質",
+   "牛磺酸",
+   "色素",
+   "維生素"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20667269",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p13395507",
+  "f": "wet",
+  "brand": "MonPetit 貓倍麗",
+  "line": "美國經典主食罐",
+  "flavor": "香烤鮮鮪",
+  "protein_source": "綜合",
+  "stage": null,
+  "ga": {
+   "p": 11,
+   "f": 2,
+   "fi": 1.5,
+   "ash": 3,
+   "m": 80
+  },
+  "kcal_kg": 800,
+  "ingredients": [
+   "豬（豬肝、豬肉副產物）",
+   "雞肉",
+   "魚類（魚湯、鮪魚）",
+   "小麥麩質",
+   "香料",
+   "玉米油",
+   "大豆蛋白",
+   "增稠劑",
+   "礦物質",
+   "牛磺酸",
+   "色素",
+   "維生素"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20667276",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p7618252",
+  "f": "wet",
+  "brand": "汪喵星球",
+  "line": "挑嘴貓鮮魚無膠主食罐",
+  "flavor": "鯖魚",
+  "protein_source": "魚",
+  "stage": "all",
+  "ga": {
+   "p": 15.8,
+   "f": 6.8,
+   "fi": 0.5,
+   "ash": 2,
+   "m": 74.4,
+   "ca": 0.29,
+   "ph": 0.23,
+   "mg": 0.03,
+   "tau": 0.1
+  },
+  "kcal_kg": 1150,
+  "ingredients": [
+   "鰹魚",
+   "鯖魚",
+   "雞胸肉",
+   "雞心肝",
+   "天然魚油(富含omega-3、DHA&EPA)",
+   "洋車前子",
+   "膳食纖維",
+   "綠藻",
+   "玫瑰果",
+   "磷酸鈣",
+   "碳酸鈣",
+   "維生素(維生素B群、維生素E、維生素D )",
+   "有機礦物質",
+   "牛磺酸"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20679743",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p7618252",
+  "f": "wet",
+  "brand": "汪喵星球",
+  "line": "挑嘴貓鮮魚無膠主食罐",
+  "flavor": "鮭魚鰹魚",
+  "protein_source": "魚",
+  "stage": "all",
+  "ga": {
+   "p": 15.2,
+   "f": 6.9,
+   "fi": 0.5,
+   "ash": 2,
+   "m": 74.9,
+   "ca": 0.3,
+   "ph": 0.24,
+   "mg": 0.03,
+   "tau": 0.1
+  },
+  "kcal_kg": 1140,
+  "ingredients": [
+   "鰹魚",
+   "鮭魚",
+   "雞心肝",
+   "天然魚油(富含omega-3、DHA&EPA)",
+   "洋車前子",
+   "膳食纖維",
+   "綠藻",
+   "玫瑰果",
+   "磷酸鈣",
+   "碳酸鈣",
+   "維生素(維生素B群、維生素E、維生素D)",
+   "有機礦物質",
+   "牛磺酸"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20679736",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "n09",
+  "f": "wet",
+  "brand": "汪喵星球",
+  "line": "FANTASTIC 98% 鮮肉無膠主食罐",
+  "flavor": "鴨肉",
+  "protein_source": "綜合",
+  "stage": "all",
+  "ga": {
+   "p": 16.3,
+   "f": 6.1,
+   "fi": 0.5,
+   "ash": 2,
+   "m": 73.6,
+   "ca": 0.29,
+   "ph": 0.23,
+   "mg": 0.02,
+   "tau": 0.15
+  },
+  "kcal_kg": 1140,
+  "ingredients": [
+   "鴨肉",
+   "雞肉",
+   "雞心肝",
+   "雞蛋黃",
+   "花蓮黃金蜆",
+   "魚油",
+   "小麥草",
+   "海藻",
+   "磷酸鈣",
+   "碳酸鈣",
+   "維生素",
+   "有機礦物質",
+   "碘鹽",
+   "牛磺酸"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20664657",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p7753746",
+  "f": "wet",
+  "brand": "汪喵星球",
+  "line": "FANTASTIC 鮮肉主食貓罐",
+  "flavor": "鴨肉",
+  "protein_source": "綜合",
+  "stage": "all",
+  "ga": {
+   "p": 16.3,
+   "f": 6.1,
+   "fi": 0.5,
+   "ash": 2,
+   "m": 73.6,
+   "ca": 0.29,
+   "ph": 0.23,
+   "mg": 0.02,
+   "tau": 0.15
+  },
+  "kcal_kg": 1140,
+  "ingredients": [
+   "鴨肉",
+   "雞肉",
+   "雞心肝",
+   "雞蛋黃",
+   "花蓮黃金蜆",
+   "魚油",
+   "小麥草",
+   "海藻",
+   "磷酸鈣",
+   "碳酸鈣",
+   "維生素",
+   "有機礦物質",
+   "碘鹽",
+   "牛磺酸"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20664657",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p7753746",
+  "f": "wet",
+  "brand": "汪喵星球",
+  "line": "FANTASTIC 98% 鮮肉無膠主食罐",
+  "flavor": "田園火雞",
+  "protein_source": "禽肉",
+  "stage": "all",
+  "ga": {
+   "p": 15.1,
+   "f": 6,
+   "fi": 0.5,
+   "ash": 2,
+   "m": 75.9,
+   "ca": 0.31,
+   "ph": 0.25,
+   "mg": 0.022,
+   "tau": 0.15
+  },
+  "kcal_kg": null,
+  "ingredients": [
+   "加拿大火雞",
+   "雞肝",
+   "雞蛋黃",
+   "綠貽貝",
+   "天然魚油",
+   "小麥草",
+   "海藻",
+   "磷酸鈣",
+   "碳酸鈣",
+   "維生素",
+   "有機礦物質",
+   "碘鹽",
+   "牛磺酸"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20716585",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p11315066",
+  "f": "wet",
+  "brand": "汪喵星球",
+  "line": "幼母貓營養主食罐",
+  "flavor": "鮮嫩雞",
+  "protein_source": "禽肉",
+  "stage": "kitten",
+  "ga": {
+   "p": 14.6,
+   "f": 7.7,
+   "fi": 0.5,
+   "ash": 2,
+   "m": 73.7,
+   "ca": 0.35,
+   "ph": 0.27,
+   "mg": 0.024,
+   "tau": 0.17
+  },
+  "kcal_kg": 1220,
+  "ingredients": [
+   "雞肉",
+   "雞肝",
+   "雞蛋黃",
+   "天然魚油 (富含 omega3、EPA&DHA)",
+   "海藻",
+   "磷酸鈣",
+   "愛爾蘭海藻鈣",
+   "維生素 ( 維生素 B 群、維生素 E、維生素 D )",
+   "有機礦物質",
+   "碘鹽",
+   "牛磺酸",
+   "美國專利 β -1",
+   "3/1",
+   "6 葡聚醣",
+   "洋車前子膳食纖維"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20648121",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p11315066",
+  "f": "wet",
+  "brand": "汪喵星球",
+  "line": "幼母貓營養主食罐",
+  "flavor": "鮭魚",
+  "protein_source": "綜合",
+  "stage": "kitten",
+  "ga": {
+   "p": 14.5,
+   "f": 7.7,
+   "fi": 0.5,
+   "ash": 2,
+   "m": 73.8,
+   "ca": 0.34,
+   "ph": 0.26,
+   "mg": 0.025,
+   "tau": 0.17
+  },
+  "kcal_kg": null,
+  "ingredients": [
+   "雞肉",
+   "鮭魚",
+   "鯉魚",
+   "雞肝",
+   "雞蛋黄",
+   "天然魚油(富含Omega-3 • EPAK DHA] ·海藻",
+   "磷酸 鈣",
+   "愛爾蘭海藻鈣",
+   "維生素(維生素B群,推生素E、維生素D)",
+   "有機礦物質",
+   "碘鹽",
+   "牛磺酸",
+   "美國專利B-1",
+   "3/1.6 葡聚離",
+   "洋車前子膳食纖維"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20825300",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p11315066",
+  "f": "wet",
+  "brand": "汪喵星球",
+  "line": "幼母貓營養主食罐",
+  "flavor": "鹿肉",
+  "protein_source": "綜合",
+  "stage": "kitten",
+  "ga": {
+   "p": 15,
+   "f": 7.4,
+   "fi": 0.5,
+   "ash": 2,
+   "m": 73.6,
+   "ca": 0.34,
+   "ph": 0.26,
+   "mg": 0.024,
+   "tau": 0.17
+  },
+  "kcal_kg": null,
+  "ingredients": [
+   "雞肉",
+   "鹿肉",
+   "雞肝",
+   "雞蛋黄",
+   "天然魚油(富含Omega-3 • EPA&DHA) - 海藻·磷酸鈣",
+   "愛爾 菌海藻鈣",
+   "維生素(推生素B群、維生素E、維生素D] -有機礦物質",
+   "碘鹽",
+   "牛磺酸",
+   "美國專利B-1",
+   "3/1",
+   "6葡聚離",
+   "洋車前子膳食纖維"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20825317",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p7618253",
+  "f": "wet",
+  "brand": "汪喵星球",
+  "line": "老貓低磷營養主食罐",
+  "flavor": "鹿野土雞",
+  "protein_source": "禽肉",
+  "stage": "adult",
+  "ga": {
+   "p": 16,
+   "f": 6,
+   "fi": 0,
+   "ash": 2,
+   "m": 75,
+   "ca": 0.19,
+   "ph": 0.15,
+   "mg": 0.013,
+   "tau": 0.17
+  },
+  "kcal_kg": 1090,
+  "ingredients": [
+   "土雞肉及雞肝",
+   "雞蛋黃",
+   "天然魚油 (富含 omega3、EPA&DHA)",
+   "朝鮮薊",
+   "磷酸鈣",
+   "碳酸鈣",
+   "維生素 ( 維生素 B 群、維生素 E、維生素 D )",
+   "有機礦物質",
+   "中鏈脂肪酸",
+   "美國專利軟骨素",
+   "碘鹽",
+   "牛磺酸",
+   "洋車前子膳食纖維"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20648145",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p7618253",
+  "f": "wet",
+  "brand": "汪喵星球",
+  "line": "老貓低磷營養主食罐",
+  "flavor": "鮭魚雞肉",
+  "protein_source": "綜合",
+  "stage": "adult",
+  "ga": {
+   "p": 15.3,
+   "f": 7.3,
+   "fi": 0,
+   "ash": 2,
+   "m": 74.4,
+   "ca": 0.2,
+   "ph": 0.16,
+   "mg": 0.014,
+   "tau": 0.17
+  },
+  "kcal_kg": 1170,
+  "ingredients": [
+   "雞肉",
+   "鮭魚",
+   "雞肝",
+   "雞蛋黃",
+   "天然魚油 (富含 omega3、EPA&DHA)",
+   "朝鮮薊",
+   "磷酸鈣",
+   "碳酸鈣",
+   "維生素 ( 維生素 B 群、維生素 E、維生素 D )",
+   "有機礦物質",
+   "中鏈脂肪酸",
+   "美國專利軟骨素",
+   "碘鹽",
+   "牛磺酸",
+   "洋車前子膳食纖維"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20648169",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p13763040",
+  "f": "wet",
+  "brand": "Aixia 愛喜雅",
+  "line": "妙喵主食軟包 70g",
+  "flavor": "27號雞肉",
+  "protein_source": "綜合",
+  "stage": null,
+  "ga": {
+   "p": 8.6,
+   "f": 2.9,
+   "fi": 0.1,
+   "ash": 3.5,
+   "m": 83.3
+  },
+  "kcal_kg": 828.6,
+  "ingredients": [
+   "魚介類（鰹魚、竹筴魚、魚肽等）",
+   "雞肉",
+   "油脂類（雞脂、椰子油、大豆油、含DHA-EPA精製魚油）",
+   "水解蛋白",
+   "小麥麵筋",
+   "乾全蛋",
+   "碗豆蛋白",
+   "寡醣",
+   "增粘安定劑",
+   "增粘多醣類",
+   "香料",
+   "礦物質類（Ca、P、K、Cl、Mg、Fe、Cu、Mn、Zn、I、Se）",
+   "調味料",
+   "聚磷酸鈉",
+   "著色料（二氧化鈦、氧化鐵、焦糖、β胡蘿蔔素）",
+   "維他命類 （A、D、E、K、B1、B2、B6、B12、菸酸、泛酸、葉酸、生物素、膽鹼）",
+   "牛磺酸"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20721176",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p14622970",
+  "f": "wet",
+  "brand": "Aixia 愛喜雅",
+  "line": "妙喵主食軟包 70g",
+  "flavor": "27號雞肉",
+  "protein_source": "綜合",
+  "stage": null,
+  "ga": {
+   "p": 8.6,
+   "f": 2.9,
+   "fi": 0.1,
+   "ash": 3.5,
+   "m": 83.3
+  },
+  "kcal_kg": 828.6,
+  "ingredients": [
+   "魚介類（鰹魚、竹筴魚、魚肽等）",
+   "雞肉",
+   "油脂類（雞脂、椰子油、大豆油、含DHA-EPA精製魚油）",
+   "水解蛋白",
+   "小麥麵筋",
+   "乾全蛋",
+   "碗豆蛋白",
+   "寡醣",
+   "增粘安定劑",
+   "增粘多醣類",
+   "香料",
+   "礦物質類（Ca、P、K、Cl、Mg、Fe、Cu、Mn、Zn、I、Se）",
+   "調味料",
+   "聚磷酸鈉",
+   "著色料（二氧化鈦、氧化鐵、焦糖、β胡蘿蔔素）",
+   "維他命類 （A、D、E、K、B1、B2、B6、B12、菸酸、泛酸、葉酸、生物素、膽鹼）",
+   "牛磺酸"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20721176",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p11961849",
+  "f": "wet",
+  "brand": "NU4PET 陪心寵糧",
+  "line": "優腎罐",
+  "flavor": "淮山燉雞",
+  "protein_source": "禽肉",
+  "stage": "adult",
+  "ga": {
+   "p": 9.5,
+   "f": 5.1,
+   "fi": 0.3,
+   "ash": 0.6,
+   "m": 82.4,
+   "ca": 0.17,
+   "ph": 0.15
+  },
+  "kcal_kg": 930,
+  "ingredients": [
+   "雞肉",
+   "魚油",
+   "雞心",
+   "雞油",
+   "鮭魚水解蛋白",
+   "綠花椰菜",
+   "酵母維生素B群",
+   "綜合維生素(A、D3、E)",
+   "綜合礦物質(鋅、鐵、銅、錳、碘)",
+   "水溶性纖維素",
+   "洋車前子",
+   "磷酸鈣",
+   "蒟蒻粉",
+   "白山藥萃取物",
+   "銀耳萃取物",
+   "酵母抽出物",
+   "牛磺酸",
+   "海藻鈣"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp008373",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p11961849",
+  "f": "wet",
+  "brand": "NU4PET 陪心寵糧",
+  "line": "優腎罐",
+  "flavor": "精燉鱸魚",
+  "protein_source": "魚",
+  "stage": "adult",
+  "ga": {
+   "p": 8.7,
+   "f": 5.2,
+   "fi": 0.5,
+   "ash": 1,
+   "m": 83,
+   "ca": 0.18,
+   "ph": 0.15
+  },
+  "kcal_kg": 880,
+  "ingredients": [
+   "鱸魚",
+   "雞心",
+   "魚油",
+   "鵪鶉蛋",
+   "鮭魚水解蛋白",
+   "雞油",
+   "綠花椰菜",
+   "酵母維生素B群",
+   "綜合維生素(A、D3、E)",
+   "綜合礦物質(鋅、鐵、銅、錳碘)",
+   "水溶性纖維素",
+   "洋車前子",
+   "海藻鈣",
+   "磷酸鈣",
+   "蒟蒻粉",
+   "甜菜根萃取物",
+   "馬鈴薯胜肽",
+   "酵母抽出物",
+   "牛磺酸"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp008375",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p11961848",
+  "f": "wet",
+  "brand": "NU4PET 陪心寵糧",
+  "line": "搖搖奶昔貓主食罐",
+  "flavor": "莓果優格雞肉",
+  "protein_source": "禽肉",
+  "stage": "all",
+  "ga": {
+   "p": 10.3,
+   "f": 3.8,
+   "fi": 0.3,
+   "ash": 0.7,
+   "m": 82.6,
+   "ca": 0.22,
+   "ph": 0.18
+  },
+  "kcal_kg": 850,
+  "ingredients": [
+   "雞肉",
+   "魚油",
+   "鵪鶉蛋",
+   "優格粉",
+   "蘋果",
+   "酵母維生素B群",
+   "綜合維生素(A、D3、E)",
+   "綜合礦物質(鋅、鐵、銅、錳、碘)",
+   "水溶性纖維素",
+   "洋車前子",
+   "磷酸鈣",
+   "菊苣纖維",
+   "藍莓粉",
+   "海藻鈣",
+   "蔬果酵素",
+   "金盞花萃取物",
+   "酵母抽出物",
+   "牛磺酸"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp008371",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p11961848",
+  "f": "wet",
+  "brand": "NU4PET 陪心寵糧",
+  "line": "搖搖奶昔貓主食罐",
+  "flavor": "芝麻雞鮪紅藜",
+  "protein_source": "綜合",
+  "stage": "all",
+  "ga": {
+   "p": 10.9,
+   "f": 4.6,
+   "fi": 0.3,
+   "ash": 0.8,
+   "m": 80.9,
+   "ca": 0.19,
+   "ph": 0.18
+  },
+  "kcal_kg": 950,
+  "ingredients": [
+   "雞肉",
+   "鮪魚",
+   "魚油",
+   "鵪鶉蛋",
+   "優格粉",
+   "蘋果",
+   "酵母維生素B群",
+   "綜合維生素(A、D3、E)",
+   "綜合礦物質(鋅、鐵、銅、錳、碘)",
+   "水溶性纖維素",
+   "洋車前子",
+   "磷酸鈣",
+   "紅藜",
+   "海藻鈣",
+   "菊苣纖維",
+   "黑芝麻",
+   "蔬果酵素",
+   "酵母抽出物",
+   "牛磺酸"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp008371",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p11961848",
+  "f": "wet",
+  "brand": "NU4PET 陪心寵糧",
+  "line": "搖搖奶昔貓主食罐",
+  "flavor": "芝士鮭魚燉蛋",
+  "protein_source": "魚",
+  "stage": "all",
+  "ga": {
+   "p": 7.7,
+   "f": 8.3,
+   "fi": 0.4,
+   "ash": 0.7,
+   "m": 80.4,
+   "ca": 0.19,
+   "ph": 0.16
+  },
+  "kcal_kg": 1160,
+  "ingredients": [
+   "鮭魚",
+   "鵪鶉蛋",
+   "優格粉",
+   "蘋果",
+   "酵母維生素B群",
+   "綜合維生素(A、D3、E)",
+   "綜合礦物質(鋅、鐵、銅、錳、碘)",
+   "水溶性纖維素",
+   "洋車前子",
+   "磷酸鈣",
+   "起司粉",
+   "菊苣纖維",
+   "海藻鈣",
+   "酵母抽出物",
+   "牛磺酸"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp008371",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p11924216",
+  "f": "wet",
+  "brand": "NU4PET 陪心寵糧",
+  "line": "Super 經典小白主食罐",
+  "flavor": "鮮雞褐藻",
+  "protein_source": "禽肉",
+  "stage": "all",
+  "ga": {
+   "p": 9.5,
+   "f": 3.5,
+   "fi": 0.5,
+   "ash": 1.5,
+   "m": 85,
+   "ca": 0.16,
+   "ph": 0.14
+  },
+  "kcal_kg": 850,
+  "ingredients": [
+   "台灣鮮雞肉",
+   "雞心",
+   "雞肝",
+   "雞油",
+   "乾燥蛋黃",
+   "鱈魚魚油",
+   "乾燥海帶",
+   "洋車前子",
+   "蒟蒻粉",
+   "酵母維生素B群",
+   "碳酸鈣",
+   "綜合維生素(A、D3、E)",
+   "綜合礦物質(鋅、鐵、銅、錳、碘)",
+   "半乳寡糖",
+   "水溶性纖維素",
+   "褐藻",
+   "牛磺酸",
+   "酵母萃取物"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20804473",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p8742491",
+  "f": "wet",
+  "brand": "ABSOLUTE HOLISTIC 超越巔峰",
+  "line": "五星主食貓罐",
+  "flavor": "經典野生鮪魚",
+  "protein_source": "綜合",
+  "stage": null,
+  "ga": {
+   "p": 12,
+   "f": 0.5,
+   "fi": 0.1,
+   "m": 87
+  },
+  "kcal_kg": 500,
+  "ingredients": [
+   "白身鮪魚",
+   "鴨心",
+   "鴨肝",
+   "鴨胗",
+   "水",
+   "木薯粉",
+   "瓜爾豆膠",
+   "維生素E",
+   "果寡糖",
+   "牛磺酸"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20808730",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p15249093",
+  "f": "wet",
+  "brand": "Cherie 法麗",
+  "line": "乳酸菌主食貓餐包",
+  "flavor": "雞肉（毛髮生長）",
+  "protein_source": "禽肉",
+  "stage": null,
+  "ga": {
+   "p": 8.5,
+   "f": 1.8,
+   "fi": 0.01,
+   "ash": 0.5,
+   "m": 87.4,
+   "ca": 0.08,
+   "ph": 0.07,
+   "mg": 0.01,
+   "tau": 0.02
+  },
+  "kcal_kg": 580,
+  "ingredients": [
+   "雞肉(28%)",
+   "木薯澱粉",
+   "葵花油",
+   "五水乳酸鈣",
+   "雞肉粉",
+   "關華豆膠",
+   "水解雞肉蛋白",
+   "鮪魚油",
+   "亞麻籽油",
+   "抗壞血酸",
+   "維生素E",
+   "氯化膽鹼",
+   "果寡糖",
+   "牛磺酸",
+   "植物乳桿菌",
+   "七水硫酸鋅",
+   "維生素B1",
+   "一水硫酸亞鐵",
+   "維生素B3",
+   "維生素A",
+   "D-泛酸鈣",
+   "一水硫酸錳",
+   "維生素B2",
+   "硫酸銅五水合物",
+   "維生素B6",
+   "維生素B9",
+   "碘化鉀",
+   "生物素",
+   "維生素B12",
+   "水"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp020913",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p15249093",
+  "f": "wet",
+  "brand": "Cherie 法麗",
+  "line": "乳酸菌主食貓餐包",
+  "flavor": "鮪魚（泌尿道保健）",
+  "protein_source": "魚",
+  "stage": null,
+  "ga": {
+   "p": 8,
+   "f": 1.5,
+   "fi": 0.01,
+   "ash": 0.6,
+   "m": 87.6,
+   "ca": 0.12,
+   "ph": 0.09,
+   "mg": 0.01,
+   "tau": 0.04
+  },
+  "kcal_kg": 535.0,
+  "ingredients": [
+   "鮪魚(28%)",
+   "木薯澱粉",
+   "葵花油",
+   "五水乳酸鈣",
+   "關華豆膠",
+   "水解雞肉蛋白",
+   "鮪魚油",
+   "維生素E",
+   "氯化膽鹼",
+   "果寡糖",
+   "牛磺酸",
+   "植物乳桿菌",
+   "蔓越莓萃取物",
+   "七水硫酸鋅",
+   "抗壞血酸",
+   "維生素B1",
+   "維生素B3",
+   "一水硫酸亞鐵",
+   "D-泛酸鈣",
+   "維生素A",
+   "維生素B2",
+   "維生素B6",
+   "一水硫酸錳",
+   "硫酸銅五水合物",
+   "維生素B9",
+   "維生素K3",
+   "生物素",
+   "維生素B12",
+   "水"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp020911",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p14082030",
+  "f": "wet",
+  "brand": "怪獸部落",
+  "line": "德國頂級魚油鮮肉無膠主食罐",
+  "flavor": "雞肉",
+  "protein_source": "禽肉",
+  "stage": "all",
+  "ga": {
+   "p": 16.3,
+   "f": 6.3,
+   "fi": 0.3,
+   "ash": 1.4,
+   "m": 75.7,
+   "ca": 0.28,
+   "ph": 0.23,
+   "mg": 0.023,
+   "tau": 0.1,
+   "o3": 0.2
+  },
+  "kcal_kg": 1110,
+  "ingredients": [
+   "雞胸肉",
+   "雞腿肉",
+   "魚油",
+   "洋車前子膳食纖維",
+   "羽衣甘藍",
+   "海藻",
+   "蔓越莓",
+   "卵磷脂",
+   "碳酸鈣",
+   "磷酸鈣",
+   "綜合維生素(A、B群、D、E)",
+   "綜合礦物質",
+   "牛磺酸"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp016306",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": false
+ },
+ {
+  "site_id": "p14082030",
+  "f": "wet",
+  "brand": "怪獸部落",
+  "line": "德國頂級魚油鮮肉無膠主食罐",
+  "flavor": "雞鯖魚",
+  "protein_source": "綜合",
+  "stage": "all",
+  "ga": {
+   "p": 17,
+   "f": 5.5,
+   "fi": 0.3,
+   "ash": 1.4,
+   "m": 75.8,
+   "ca": 0.27,
+   "ph": 0.22,
+   "tau": 0.1,
+   "o3": 0.2
+  },
+  "kcal_kg": 1060,
+  "ingredients": [
+   "雞胸肉",
+   "雞腿肉",
+   "鯖魚",
+   "魚油",
+   "洋車前子膳食纖維",
+   "羽衣甘藍",
+   "海藻",
+   "蔓越莓卵磷脂",
+   "碳酸鈣",
+   "磷酸鈣",
+   "綜合維生素(A、B群、D、E)",
+   "綜合礦物質",
+   "牛磺酸"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp016305",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": false
+ },
+ {
+  "site_id": "p14082030",
+  "f": "wet",
+  "brand": "怪獸部落",
+  "line": "德國頂級魚油鮮肉無膠主食罐",
+  "flavor": "雞鱈魚",
+  "protein_source": "綜合",
+  "stage": "all",
+  "ga": {
+   "p": 15.7,
+   "f": 5.6,
+   "fi": 0.3,
+   "ash": 1.4,
+   "m": 77,
+   "ca": 0.26,
+   "ph": 0.22,
+   "mg": 0.02,
+   "tau": 0.1,
+   "o3": 0.2
+  },
+  "kcal_kg": 1030,
+  "ingredients": [
+   "鰹魚",
+   "黃線狹鱈",
+   "雞腿肉",
+   "魚油",
+   "洋車前子膳食纖維",
+   "羽衣甘藍",
+   "海藻",
+   "蔓越莓",
+   "卵磷脂",
+   "碳酸鈣",
+   "磷酸鈣綜合維生素(A、B群、D、E)",
+   "綜合礦物質",
+   "牛磺酸"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp016307",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": false
+ },
+ {
+  "site_id": "p14082030",
+  "f": "wet",
+  "brand": "怪獸部落",
+  "line": "德國頂級魚油鮮肉無膠主食罐",
+  "flavor": "蝦鰹魚",
+  "protein_source": "綜合",
+  "stage": "all",
+  "ga": {
+   "p": 16.8,
+   "f": 5.2,
+   "fi": 0.3,
+   "ash": 1.4,
+   "m": 76.3,
+   "ca": 0.26,
+   "ph": 0.21,
+   "mg": 0.021,
+   "tau": 0.1,
+   "o3": 0.2
+  },
+  "kcal_kg": 1030,
+  "ingredients": [
+   "鰹魚",
+   "雞腿肉",
+   "磷蝦魚油",
+   "洋車前子膳食纖維",
+   "羽衣甘藍",
+   "海藻",
+   "蔓越莓",
+   "卵磷脂",
+   "碳酸鈣",
+   "磷酸鈣",
+   "綜合維生素(A、B群、D、E)",
+   "綜合礦物質",
+   "牛磺酸"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp016304",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": false
+ },
+ {
+  "site_id": "p15684064",
+  "f": "wet",
+  "brand": "怪獸部落",
+  "line": "乾杯聯名 月見牛舌主食餐包",
+  "flavor": "牛舌嫩雞",
+  "protein_source": "綜合",
+  "stage": null,
+  "ga": {
+   "p": 14.2,
+   "f": 4.5,
+   "fi": 0.4,
+   "ash": 1.3,
+   "m": 79,
+   "ca": 0.23,
+   "ph": 0.2,
+   "mg": 0.025,
+   "tau": 0.2
+  },
+  "kcal_kg": 880,
+  "ingredients": [
+   "雞肉",
+   "牛舌",
+   "牛腿肉",
+   "滴牛精",
+   "雞蛋黃",
+   "魚油",
+   "洋車前子膳食纖維",
+   "磷酸鈣",
+   "碳酸鈣",
+   "綜合維生素(維生素A、B、D、E)",
+   "綜合礦物質",
+   "牛磺酸",
+   "羽衣甘藍",
+   "海藻",
+   "蔓越莓"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp021683",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p15506346",
+  "f": "wet",
+  "brand": "Cats in the Kitchen 凱特美廚",
+  "line": "無穀主食罐",
+  "flavor": "弗里克嫩雞",
+  "protein_source": "綜合",
+  "stage": null,
+  "ga": {
+   "p": 10,
+   "f": 2.5,
+   "fi": 0.5,
+   "ash": 1.5,
+   "m": 85,
+   "tau": 0.05
+  },
+  "kcal_kg": null,
+  "ingredients": [
+   "雞湯",
+   "雞肉（去骨、去皮雞胸肉）",
+   "鮪魚",
+   "鮭魚",
+   "葵花籽油",
+   "刺槐豆膠",
+   "磷酸三鈣",
+   "瓜爾膠",
+   "黃原膠",
+   "魚油",
+   "氯化鉀",
+   "氯化膽鹼",
+   "牛磺酸",
+   "維生素E",
+   "鋅硫酸",
+   "維生素B1",
+   "維生素B3",
+   "泛酸鈣",
+   "維生素A",
+   "碘化鉀",
+   "硫酸錳",
+   "硫酸亞鐵",
+   "維生素B2",
+   "維生素B6",
+   "維生素D3",
+   "硫酸銅",
+   "葉酸",
+   "維生素B12"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20656430",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p15506346",
+  "f": "wet",
+  "brand": "Cats in the Kitchen 凱特美廚",
+  "line": "無穀主食罐",
+  "flavor": "鄉村雙雞丸",
+  "protein_source": "禽肉",
+  "stage": null,
+  "ga": {
+   "p": 8,
+   "f": 2.5,
+   "fi": 0.5,
+   "ash": 1.5,
+   "m": 85,
+   "tau": 0.05
+  },
+  "kcal_kg": null,
+  "ingredients": [
+   "雞湯",
+   "雞肉",
+   "火雞肉",
+   "葵花籽油",
+   "刺槐豆膠",
+   "磷酸三鈣",
+   "魚油",
+   "瓜爾豆膠",
+   "黃原膠",
+   "氯化鉀",
+   "氯化膽鹼",
+   "牛磺酸",
+   "維生素E",
+   "硫酸鋅",
+   "維生素B1",
+   "維生素B3",
+   "泛酸鈣",
+   "維生素A",
+   "碘化鉀",
+   "硫酸錳",
+   "硫酸亞鐵",
+   "維生素D3",
+   "維生素B2",
+   "維生素B6",
+   "硫酸銅",
+   "葉酸",
+   "維生素B12"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20656430",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p13854447",
+  "f": "wet",
+  "brand": "Cats in the Kitchen 凱特美廚",
+  "line": "無穀主食罐",
+  "flavor": "弗里克嫩雞",
+  "protein_source": "綜合",
+  "stage": null,
+  "ga": {
+   "p": 10,
+   "f": 2.5,
+   "fi": 0.5,
+   "ash": 1.5,
+   "m": 85,
+   "tau": 0.05
+  },
+  "kcal_kg": null,
+  "ingredients": [
+   "雞湯",
+   "雞肉（去骨、去皮雞胸肉）",
+   "鮪魚",
+   "鮭魚",
+   "葵花籽油",
+   "刺槐豆膠",
+   "磷酸三鈣",
+   "瓜爾膠",
+   "黃原膠",
+   "魚油",
+   "氯化鉀",
+   "氯化膽鹼",
+   "牛磺酸",
+   "維生素E",
+   "鋅硫酸",
+   "維生素B1",
+   "維生素B3",
+   "泛酸鈣",
+   "維生素A",
+   "碘化鉀",
+   "硫酸錳",
+   "硫酸亞鐵",
+   "維生素B2",
+   "維生素B6",
+   "維生素D3",
+   "硫酸銅",
+   "葉酸",
+   "維生素B12"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20656430",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p13854447",
+  "f": "wet",
+  "brand": "Cats in the Kitchen 凱特美廚",
+  "line": "無穀主食罐",
+  "flavor": "鄉村雙雞丸",
+  "protein_source": "禽肉",
+  "stage": null,
+  "ga": {
+   "p": 8,
+   "f": 2.5,
+   "fi": 0.5,
+   "ash": 1.5,
+   "m": 85,
+   "tau": 0.05
+  },
+  "kcal_kg": null,
+  "ingredients": [
+   "雞湯",
+   "雞肉",
+   "火雞肉",
+   "葵花籽油",
+   "刺槐豆膠",
+   "磷酸三鈣",
+   "魚油",
+   "瓜爾豆膠",
+   "黃原膠",
+   "氯化鉀",
+   "氯化膽鹼",
+   "牛磺酸",
+   "維生素E",
+   "硫酸鋅",
+   "維生素B1",
+   "維生素B3",
+   "泛酸鈣",
+   "維生素A",
+   "碘化鉀",
+   "硫酸錳",
+   "硫酸亞鐵",
+   "維生素D3",
+   "維生素B2",
+   "維生素B6",
+   "硫酸銅",
+   "葉酸",
+   "維生素B12"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20656430",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p8526098",
+  "f": "wet",
+  "brand": "Natural10 自然食",
+  "line": "貓主食罐 天然無穀 80g",
+  "flavor": "昆布雞肉",
+  "protein_source": "綜合",
+  "stage": null,
+  "ga": {
+   "p": 9.6,
+   "f": 6.6,
+   "ash": 0.75,
+   "m": 81.1,
+   "ca": 0.178,
+   "ph": 0.14,
+   "tau": 0.05
+  },
+  "kcal_kg": 1057.5,
+  "ingredients": [
+   "雞肉",
+   "高湯",
+   "雞肝",
+   "雞心",
+   "山藥",
+   "豌豆",
+   "鮭魚油",
+   "昆布",
+   "洋車前子",
+   "碳酸鈣",
+   "膽鹼",
+   "檸檬酸鐵",
+   "氧化鋅",
+   "維生素E",
+   "維生素B1",
+   "碘化鉀"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp014091",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true,
+  "note": "包裝以每罐 80 g 標示，已換算為每 100 g"
+ },
+ {
+  "site_id": "p13629439",
+  "f": "wet",
+  "brand": "Sheba",
+  "line": "主食慕斯罐",
+  "flavor": "雞肉佐雞肝",
+  "protein_source": "綜合",
+  "stage": null,
+  "ga": {
+   "p": 11.5,
+   "f": 4.5,
+   "fi": 3.5,
+   "m": 72
+  },
+  "kcal_kg": null,
+  "ingredients": [
+   "去骨雞肉",
+   "肉類及其副產品(雞、牛)",
+   "水",
+   "雞肝",
+   "羥丙基磷酸二澱粉",
+   "鮪魚",
+   "礦物質",
+   "牛磺酸",
+   "乾燥酵母",
+   "葵花油",
+   "維生素",
+   "關華豆膠",
+   "乙烯二胺四醋酸二鈉"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp013867",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p13629439",
+  "f": "wet",
+  "brand": "Sheba",
+  "line": "主食慕斯罐",
+  "flavor": "雞肉佐羊心",
+  "protein_source": "綜合",
+  "stage": null,
+  "ga": {
+   "p": 11.5,
+   "f": 4.5,
+   "fi": 3.5,
+   "m": 72
+  },
+  "kcal_kg": null,
+  "ingredients": [
+   "去骨雞肉",
+   "肉類及其副產品(雞、牛)",
+   "水",
+   "羊心",
+   "羥丙基磷酸二澱粉",
+   "鮪魚",
+   "礦物質",
+   "牛磺酸",
+   "乾燥酵母",
+   "葵花油",
+   "維生素",
+   "關華豆膠",
+   "乙烯二胺四醋酸二鈉"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp013868",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p14097173",
+  "f": "wet",
+  "brand": "Pro Plan 冠能",
+  "line": "主食餐包",
+  "flavor": "成貓挑嘴潤毛鮭魚",
+  "protein_source": "綜合",
+  "stage": "adult",
+  "ga": {
+   "p": 11.3,
+   "f": 2.9,
+   "fi": 1.65,
+   "ash": 2.5,
+   "m": 80,
+   "ca": 0.2,
+   "ph": 0.2
+  },
+  "kcal_kg": null,
+  "ingredients": [
+   "水",
+   "雞肉副產物及雞肉蓉",
+   "羊肉副產物",
+   "魚類（含鮭魚及魚油）",
+   "穀類及植物產品",
+   "礦物質",
+   "維生素",
+   "胺基酸",
+   "菊苣纖維",
+   "抗氧化劑"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp004817",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p11188199",
+  "f": "wet",
+  "brand": "Pro Plan 冠能",
+  "line": "功能性主食餐包",
+  "flavor": "成貓泌尿保健",
+  "protein_source": "綜合",
+  "stage": "adult",
+  "ga": {
+   "p": 11.2,
+   "f": 2.8,
+   "fi": 0.33,
+   "ash": 2.5,
+   "m": 80,
+   "ca": 0.3,
+   "ph": 0.2
+  },
+  "kcal_kg": 850,
+  "ingredients": [
+   "水",
+   "雞肉副產物及雞肉蓉",
+   "羊肉副產物",
+   "牛肉副產物",
+   "魚類（含魚油）",
+   "穀類及植物產品",
+   "礦物質",
+   "維生素",
+   "胺基酸",
+   "菊苣纖維",
+   "抗氧化劑"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20770037",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p11188199",
+  "f": "wet",
+  "brand": "Pro Plan 冠能",
+  "line": "功能性主食餐包",
+  "flavor": "成貓敏感膚質及腸胃",
+  "protein_source": "綜合",
+  "stage": "adult",
+  "ga": {
+   "p": 11.5,
+   "f": 2.9,
+   "fi": 0.55,
+   "ash": 2.5,
+   "m": 80,
+   "ca": 0.3,
+   "ph": 0.2
+  },
+  "kcal_kg": null,
+  "ingredients": [
+   "水",
+   "雞肉副產物及雞肉蓉",
+   "羊肉副產物",
+   "魚類（含沙丁魚及魚油）",
+   "穀類及植物產品",
+   "礦物質",
+   "維生素",
+   "胺基酸",
+   "菊苣纖維",
+   "抗氧化劑"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp004818",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p7090017",
+  "f": "wet",
+  "brand": "CRIUS 克瑞斯",
+  "line": "無穀貓用主食餐罐",
+  "flavor": "鮮鮪魚",
+  "protein_source": "魚",
+  "stage": null,
+  "ga": {
+   "p": 13.14,
+   "f": 3.13,
+   "fi": 0.48,
+   "ash": 2.61,
+   "m": 80.62,
+   "ca": 0.33,
+   "ph": 0.25
+  },
+  "kcal_kg": 861.0,
+  "ingredients": [
+   "鮮肉湯",
+   "鮪魚",
+   "南瓜",
+   "啤酒酵母",
+   "羊血",
+   "魚油",
+   "碳酸鈣",
+   "焦磷酸四鈉",
+   "瓊脂",
+   "肉桂",
+   "關華豆膠",
+   "氯化鉀",
+   "維生素＆礦物質",
+   "綠唇貽貝",
+   "牛磺酸",
+   "氯化膽鹼",
+   "絲蘭",
+   "輔酶Q10"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20642815",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p7090017",
+  "f": "wet",
+  "brand": "CRIUS 克瑞斯",
+  "line": "無穀貓用主食餐罐",
+  "flavor": "野生鮭",
+  "protein_source": "魚",
+  "stage": null,
+  "ga": {
+   "p": 10.21,
+   "f": 8.45,
+   "fi": 0.45,
+   "ash": 2.81,
+   "m": 74.02,
+   "ca": 0.4,
+   "ph": 0.31
+  },
+  "kcal_kg": 1325.0,
+  "ingredients": [
+   "鮮肉湯",
+   "鮭魚",
+   "鱈魚",
+   "南瓜",
+   "啤酒酵母",
+   "羊血",
+   "魚油",
+   "碳酸鈣",
+   "焦磷酸四鈉",
+   "瓊脂",
+   "肉桂",
+   "關華豆膠",
+   "氯化鉀",
+   "維生素＆礦物質",
+   "綠唇貽貝",
+   "牛磺酸",
+   "氯化膽鹼",
+   "絲蘭",
+   "輔酶Q10"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20642815",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p7090017",
+  "f": "wet",
+  "brand": "CRIUS 克瑞斯",
+  "line": "無穀貓用主食餐罐",
+  "flavor": "風味牛",
+  "protein_source": "綜合",
+  "stage": null,
+  "ga": {
+   "p": 10.45,
+   "f": 6.02,
+   "fi": 0.58,
+   "ash": 3.16,
+   "m": 75.18,
+   "ca": 0.48,
+   "ph": 0.34
+  },
+  "kcal_kg": 1138.0,
+  "ingredients": [
+   "鮮肉湯",
+   "牛肉",
+   "牛肝",
+   "牛肺",
+   "牛腎",
+   "南瓜",
+   "啤酒酵母",
+   "羊血",
+   "魚油",
+   "碳酸鈣",
+   "焦磷酸四鈉",
+   "瓊脂",
+   "肉桂",
+   "關華豆膠",
+   "氯化鉀",
+   "維生素＆礦物質",
+   "綠唇貽貝",
+   "牛磺酸",
+   "氯化膽鹼",
+   "絲蘭",
+   "輔酶Q10"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20642815",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p7090017",
+  "f": "wet",
+  "brand": "CRIUS 克瑞斯",
+  "line": "無穀貓用主食餐罐",
+  "flavor": "牧野羊",
+  "protein_source": "綜合",
+  "stage": null,
+  "ga": {
+   "p": 9.83,
+   "f": 7.82,
+   "fi": 0.46,
+   "ash": 3.15,
+   "m": 74.96,
+   "ca": 0.42,
+   "ph": 0.36
+  },
+  "kcal_kg": 1240,
+  "ingredients": [
+   "鮮肉湯",
+   "羊肉",
+   "羊肝",
+   "羊肺",
+   "羊腎",
+   "南瓜",
+   "啤酒酵母",
+   "羊血",
+   "魚油",
+   "碳酸鈣",
+   "焦磷酸四鈉",
+   "瓊脂",
+   "肉桂",
+   "關華豆膠",
+   "氯化鉀",
+   "維生素&礦物質",
+   "綠唇貽貝",
+   "牛磺酸",
+   "氯化膽鹼",
+   "絲蘭",
+   "輔酶Q10"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20642815",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p7090017",
+  "f": "wet",
+  "brand": "CRIUS 克瑞斯",
+  "line": "無穀貓用主食餐罐",
+  "flavor": "低敏鴨",
+  "protein_source": "綜合",
+  "stage": null,
+  "ga": {
+   "p": 9.57,
+   "f": 8.48,
+   "fi": 0.31,
+   "ash": 2.66,
+   "m": 77.87,
+   "ca": 0.41,
+   "ph": 0.29
+  },
+  "kcal_kg": 1206.0,
+  "ingredients": [
+   "鮮肉湯",
+   "鴨肉",
+   "雞肝",
+   "南瓜",
+   "啤酒酵母",
+   "羊血",
+   "魚油",
+   "碳酸鈣",
+   "焦磷酸四鈉",
+   "瓊脂",
+   "肉桂",
+   "關華豆膠",
+   "氯化鉀",
+   "維生素＆礦物質",
+   "綠唇貽貝",
+   "牛磺酸",
+   "氯化膽鹼",
+   "絲蘭",
+   "輔酶Q10"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20642815",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p7090017",
+  "f": "wet",
+  "brand": "CRIUS 克瑞斯",
+  "line": "無穀貓用主食餐罐",
+  "flavor": "放養雞",
+  "protein_source": "禽肉",
+  "stage": null,
+  "ga": {
+   "p": 10.45,
+   "f": 5.22,
+   "fi": 0.31,
+   "ash": 2.53,
+   "m": 79.31,
+   "ca": 0.39,
+   "ph": 0.3
+  },
+  "kcal_kg": 970,
+  "ingredients": [
+   "鮮肉湯",
+   "雞肉",
+   "雞肝",
+   "南瓜",
+   "啤酒酵母",
+   "羊血",
+   "魚油",
+   "碳酸鈣",
+   "焦磷酸四鈉",
+   "瓊脂",
+   "肉桂",
+   "關華豆膠",
+   "氯化鉀",
+   "維生素＆礦物質",
+   "綠唇貽貝",
+   "牛磺酸",
+   "氯化膽鹼",
+   "絲蘭",
+   "輔酶Q10"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20642815",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p13321798",
+  "f": "wet",
+  "brand": "K9 Natural",
+  "line": "鮮燉貓無穀主食罐",
+  "flavor": "雞肉",
+  "protein_source": "禽肉",
+  "stage": null,
+  "ga": {
+   "p": 9.5,
+   "f": 5.5,
+   "fi": 1.6,
+   "m": 82,
+   "tau": 0.07
+  },
+  "kcal_kg": 1013.0,
+  "ingredients": [
+   "雞肉",
+   "紐西蘭純水",
+   "雞肝",
+   "紐西蘭綠唇貝",
+   "魚油",
+   "亞麻籽殼",
+   "乾海藻",
+   "鹽",
+   "牛磺酸",
+   "氯化膽鹼",
+   "維生素E",
+   "氧化鎂",
+   "鋅蛋白",
+   "銅蛋白",
+   "錳蛋白",
+   "維生素B1",
+   "葉酸",
+   "維生素D3"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp012398",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p13321798",
+  "f": "wet",
+  "brand": "K9 Natural",
+  "line": "鮮燉貓無穀主食罐",
+  "flavor": "羊鮭",
+  "protein_source": "綜合",
+  "stage": null,
+  "ga": {
+   "p": 8.5,
+   "f": 7.5,
+   "fi": 1.6,
+   "m": 81,
+   "tau": 0.06
+  },
+  "kcal_kg": 1060,
+  "ingredients": [
+   "羊心",
+   "紐西蘭純水",
+   "鮭魚",
+   "羊腎",
+   "羊肝",
+   "羊血",
+   "碳酸鈣",
+   "磷酸氫二鉀",
+   "亞麻籽殼",
+   "紐西蘭綠唇貝",
+   "乾海藻",
+   "牛磺酸",
+   "維生素E",
+   "氧化鎂",
+   "鋅蛋白",
+   "銅蛋白",
+   "錳蛋白",
+   "維生素B1",
+   "維生素D3",
+   "葉酸"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp012399",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p13321798",
+  "f": "wet",
+  "brand": "K9 Natural",
+  "line": "鮮燉貓無穀主食罐",
+  "flavor": "羊肉",
+  "protein_source": "綜合",
+  "stage": null,
+  "ga": {
+   "p": 8,
+   "f": 8,
+   "fi": 1.6,
+   "m": 82,
+   "tau": 0.07
+  },
+  "kcal_kg": 1211.0,
+  "ingredients": [
+   "羊肉",
+   "紐西蘭純水",
+   "羊肚",
+   "羊心",
+   "羊腎",
+   "羊脾",
+   "羊肝",
+   "羊血",
+   "磨碎羊骨",
+   "紐西蘭綠唇貝",
+   "魚油",
+   "亞麻籽片",
+   "磷酸氫二鉀",
+   "乾海藻",
+   "鹽",
+   "牛磺酸",
+   "維生素E",
+   "氧化鎂",
+   "鋅蛋白",
+   "銅蛋白",
+   "錳蛋白",
+   "維生素B1",
+   "葉酸",
+   "維生素D3"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp012400",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p13321798",
+  "f": "wet",
+  "brand": "K9 Natural",
+  "line": "鮮燉貓無穀主食罐",
+  "flavor": "雞羊",
+  "protein_source": "綜合",
+  "stage": null,
+  "ga": {
+   "p": 9.6,
+   "f": 5,
+   "fi": 0.3,
+   "m": 82.5,
+   "tau": 0.06
+  },
+  "kcal_kg": 895.0,
+  "ingredients": [
+   "雞肉",
+   "羊心",
+   "紐西蘭純水",
+   "羊腎",
+   "羊肝",
+   "羊血",
+   "亞麻籽殼",
+   "紐西蘭綠唇貝",
+   "乾海藻",
+   "牛磺酸",
+   "維生素E",
+   "氧化鎂",
+   "鋅蛋白",
+   "銅蛋白",
+   "錳蛋白",
+   "維生素B1",
+   "維生素D3",
+   "葉酸"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp012401",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p13321798",
+  "f": "wet",
+  "brand": "K9 Natural",
+  "line": "鮮燉貓無穀主食罐",
+  "flavor": "雞鹿",
+  "protein_source": "綜合",
+  "stage": null,
+  "ga": {
+   "p": 9,
+   "f": 5,
+   "fi": 1.5,
+   "m": 82.5,
+   "tau": 0.06
+  },
+  "kcal_kg": 862.0,
+  "ingredients": [
+   "雞肉",
+   "雞心",
+   "紐西蘭純淨水",
+   "鹿腎",
+   "鹿肝",
+   "鹿血",
+   "亞麻籽殼",
+   "紐西蘭綠唇貝",
+   "乾海藻",
+   "牛磺酸",
+   "維生素E",
+   "氧化鎂",
+   "鋅蛋白",
+   "銅蛋白",
+   "錳蛋白",
+   "維生素B1",
+   "維生素D3",
+   "葉酸"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp012402",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p15476450",
+  "f": "wet",
+  "brand": "WERUVA 唯美味",
+  "line": "貓咪主食罐 85g",
+  "flavor": "夏威夷盛宴",
+  "protein_source": "魚",
+  "stage": null,
+  "ga": {
+   "p": 12,
+   "f": 1.5,
+   "fi": 1,
+   "ash": 1.5,
+   "m": 84,
+   "ca": 0.25,
+   "ph": 0.2,
+   "mg": 0.024,
+   "tau": 0.05
+  },
+  "kcal_kg": 729.4,
+  "ingredients": [
+   "鯖魚",
+   "適量的水平衡加工",
+   "南瓜",
+   "馬鈴薯澱粉",
+   "葵花籽油",
+   "黃原膠",
+   "氯化膽鹼",
+   "牛磺酸",
+   "磷酸三鈣",
+   "硫酸鋅",
+   "維生素E補充劑",
+   "維生素B3",
+   "維生素B1",
+   "泛酸鈣",
+   "硫酸錳",
+   "維生素A補充劑",
+   "硫酸亞鐵",
+   "維生素B2",
+   "維生素B6",
+   "維生素D3補充劑",
+   "硫酸銅",
+   "葉酸",
+   "碘化鉀",
+   "維生素K3·亞硒酸",
+   "生物素",
+   "維生素B12補充劑"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20072988",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p9585946",
+  "f": "wet",
+  "brand": "MDARYN 喵樂",
+  "line": "肉食控主食罐",
+  "flavor": "嫩雞鮭魚",
+  "protein_source": "綜合",
+  "stage": "all",
+  "ga": {
+   "p": 13.5,
+   "f": 4.5,
+   "fi": 0.4,
+   "ash": 1.5,
+   "m": 80,
+   "ca": 0.21,
+   "ph": 0.17
+  },
+  "kcal_kg": 970,
+  "ingredients": [
+   "雞肉",
+   "鮮魚",
+   "雞心",
+   "雞肝",
+   "寒天",
+   "乾燥酵母",
+   "綜合胺基酸",
+   "複合維生素(維生素A、維生素B1、維生素B2、菸鹼酸、泛酸、維生素B6、葉酸、維生素B12、維生素C、維生素D、維生素E)",
+   "複合礦物質(鈣、磷、鎂、銅、鐵、鋅、鉻、錳、碘)",
+   "牛磺酸",
+   "茶胺酸"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20843267",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p9585946",
+  "f": "wet",
+  "brand": "MDARYN 喵樂",
+  "line": "肉食控主食罐",
+  "flavor": "嫩雞旗魚",
+  "protein_source": "綜合",
+  "stage": "all",
+  "ga": {
+   "p": 14,
+   "f": 4,
+   "fi": 0.4,
+   "ash": 1.5,
+   "m": 80,
+   "ca": 0.21,
+   "ph": 0.17
+  },
+  "kcal_kg": 950,
+  "ingredients": [
+   "雞肉",
+   "旗魚",
+   "雞心",
+   "雞肝",
+   "寒天",
+   "乾燥酵母",
+   "綜合胺基酸",
+   "複合維生素(維生素A、維生素B1、維生素B2、菸鹼酸、泛酸、維生素B6、葉酸、維生素B12、維生素C、維生素D、維生素E)",
+   "複合礦物質(鈣、磷、鎂、銅、鐵、鋅、鉻、錳、碘)",
+   "牛磺酸",
+   "左旋肉鹼"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/20843274",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p12751763",
+  "f": "wet",
+  "brand": "Meow Servant 喵皇奴",
+  "line": "虻貓機能主食罐",
+  "flavor": "雞與黑水虻",
+  "protein_source": "綜合",
+  "stage": "all",
+  "ga": {
+   "p": 12.9,
+   "f": 6,
+   "fi": 0.4,
+   "ash": 1.7,
+   "m": 78,
+   "ca": 0.33,
+   "ph": 0.27,
+   "mg": 0.08,
+   "tau": 0.085
+  },
+  "kcal_kg": 1000,
+  "ingredients": [
+   "雞肉",
+   "水",
+   "黑水虻",
+   "雞肝",
+   "雞心",
+   "雞油",
+   "綜合礦物質維生素",
+   "乳化劑(蛋黃粉、蔗糖酯)",
+   "增稠劑(CMC)",
+   "碳酸鈣",
+   "水解蛋白",
+   "魚油",
+   "碘鹽",
+   "洋車前子",
+   "南瓜",
+   "綜合胺基酸",
+   "牛磺酸",
+   "褐藻醣膠"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp007538",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p12751763",
+  "f": "wet",
+  "brand": "Meow Servant 喵皇奴",
+  "line": "虻貓機能主食罐",
+  "flavor": "海瓜子與黑水虻",
+  "protein_source": "綜合",
+  "stage": "all",
+  "ga": {
+   "p": 15.3,
+   "f": 4.2,
+   "fi": 0.3,
+   "ash": 2,
+   "m": 77.3,
+   "ca": 0.32,
+   "ph": 0.29,
+   "mg": 0.08,
+   "tau": 0.077
+  },
+  "kcal_kg": 924.0,
+  "ingredients": [
+   "雞肉",
+   "水",
+   "黑水虻",
+   "海瓜子",
+   "綜合礦物質維生素",
+   "乳化劑(蛋黃粉、蔗糖酯)",
+   "增稠劑(CMC)",
+   "碳酸鈣",
+   "水解蛋白",
+   "魚油",
+   "碘鹽",
+   "洋車前子",
+   "南瓜",
+   "牛磺酸",
+   "綜合胺基酸",
+   "褐藻醣膠"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp011640",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p15149117",
+  "f": "wet",
+  "brand": "Neko 吶一口",
+  "line": "德國無穀主食餐包",
+  "flavor": "雞肉鮪魚",
+  "protein_source": "綜合",
+  "stage": null,
+  "ga": {
+   "p": 10.2,
+   "f": 5.8,
+   "fi": 0.4,
+   "ash": 3,
+   "m": 78,
+   "ca": 0.29,
+   "ph": 0.26,
+   "tau": 0.15
+  },
+  "kcal_kg": 999.9,
+  "ingredients": [
+   "雞肉 45% (由肉、心、胃、肝、頸部組成)",
+   "雞高湯 32.6%",
+   "鮪魚 20%",
+   "礦物質 1%",
+   "蒲公英 1%",
+   "鮭魚油 0.2%",
+   "玫瑰果 0.1%",
+   "綠唇貽貝 0.1%"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp020402",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p15149117",
+  "f": "wet",
+  "brand": "Neko 吶一口",
+  "line": "德國無穀主食餐包",
+  "flavor": "鮭魚綠唇貽貝",
+  "protein_source": "魚",
+  "stage": "adult",
+  "ga": {
+   "p": 9.8,
+   "f": 8,
+   "fi": 0.4,
+   "ash": 3.5,
+   "m": 76,
+   "ca": 0.35,
+   "ph": 0.33,
+   "tau": 0.15
+  },
+  "kcal_kg": 1153.0,
+  "ingredients": [
+   "鮭魚 65%",
+   "魚高湯 33.9%",
+   "礦物質 1%",
+   "綠唇貽貝 0.1%"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp020407",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p15678220",
+  "f": "wet",
+  "brand": "Hill's 希爾思",
+  "line": "成貓主食罐 82g",
+  "flavor": "敏感胃腸與皮膚 雞肉",
+  "protein_source": "禽肉",
+  "stage": "adult",
+  "ga": {
+   "p": 6.3,
+   "f": 4,
+   "fi": 1.5,
+   "m": 78
+  },
+  "kcal_kg": 1064.0,
+  "ingredients": [
+   "雞湯",
+   "雞肉",
+   "火雞肉",
+   "胡蘿蔔",
+   "綠豌豆",
+   "蛋白",
+   "馬鈴薯澱粉",
+   "雞脂肪",
+   "菠菜",
+   "雞肝香料",
+   "氯化膽鹼",
+   "左旋離胺酸",
+   "魚油",
+   "氯化鈣",
+   "磷酸氫二鈉",
+   "壓萃蔓越莓",
+   "氯化鉀",
+   "牛磺酸",
+   "維生素(維生素E添加劑、硝酸硫胺(維生素B1)、抗壞血酸(維生素C來源)、菸鹼酸添加劑、維生素B6、泛酸鈣、維生素B12添加劑、核黃素添加劑、生物素、維生素D3添加劑、葉酸)",
+   "DL-蛋胺酸",
+   "礦物質(氧化鋅、硫酸亞鐵、硫酸錳、硫酸銅、碘酸鈣)",
+   "β-胡蘿蔔素"
+  ],
+  "sources": [
+   {
+    "url": "https://shop.petpark.com.tw/wp016347",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ },
+ {
+  "site_id": "p13757613",
+  "f": "wet",
+  "brand": "LILY'S KITCHEN 莉莉廚房",
+  "line": "成貓主食罐",
+  "flavor": "雞肉（成貓 Paté）",
+  "protein_source": "禽肉",
+  "stage": "adult",
+  "ga": {
+   "p": 9.5,
+   "f": 5.5,
+   "fi": 0.3,
+   "ash": 2.2,
+   "m": 82.0,
+   "tau": 0.08
+  },
+  "kcal_kg": 870.0,
+  "ingredients": [
+   "雞肉",
+   "礦物質",
+   "鮭魚油",
+   "海藻"
+  ],
+  "sources": [
+   {
+    "url": "https://www.zooplus.de/shop/katzen/katzenfutter_dose/lilys_kitchen/2004549",
+    "date": "2026-12-26"
+   }
+  ],
+  "status": "verified",
+  "keep_other": true
+ }
+]
