@@ -1,4 +1,5 @@
-# 從 momo 盤點快照產生網站品項資料，寫進 public/index.html 的 GEN 區塊
+# 從 momo 盤點快照產生網站品項資料，寫進 public/index.html 的 GEN 區塊（只在要新增品項時用，會重新編 id）
+# 每週價格更新請用 scripts/update_prices.py；跑完這支要同步補 data/site_map.json
 import re,json,sys,collections
 SNAP=sys.argv[1]; HTML=sys.argv[2]; DATE=sys.argv[3]
 rows=json.load(open(SNAP,encoding='utf-8'))
@@ -75,7 +76,7 @@ for k,g in groups.items():
 upd={}
 for eid,xs in merge.items():
     upd[eid]=[[x['total_kg'],x['price']] if x['f']=='dry' else [round(x['unit_kg']*1000),x['packs'],x['price']]+([1] if pouch(x['name']) else []) for x in xs]
-block='// GEN:BEGIN 由 scripts/gen_site.py 產生（momo '+DATE+'），請勿手改\nconst GEN='+json.dumps(gen,ensure_ascii=False,separators=(',',':'))+';\nconst UPD='+json.dumps(upd,ensure_ascii=False,separators=(',',':'))+';\nconst PRICE_DATE='+json.dumps(DATE)+';\n// GEN:END'
+block='// GEN:BEGIN 由 scripts/gen_site.py 產生（momo '+DATE+'），請勿手改\nconst GEN='+json.dumps(gen,ensure_ascii=False,separators=(',',':'))+';\n// GEN:END'
 if '// GEN:BEGIN' in html: html=re.sub(r'// GEN:BEGIN[\s\S]*?// GEN:END',lambda m:block,html)
 else:
     i=html.index('const PR=['); html=html[:i]+block+'\n'+html[i:]
