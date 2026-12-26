@@ -483,6 +483,7 @@ function flags(p,cats){
  if(g.tdf&&g.fi&&g.tdf>=g.fi*2)F.push({lv:3,t:'含可溶性纖維，有助排毛球'});
  if(!a.est.ash&&a.ashD>10)F.push({lv:2,t:'礦物質總量偏高'});
  if(a.tauD!=null&&a.tauD>=.1)F.push({lv:3,t:'牛磺酸有明確標示'});
+ else if(a.tauD==null&&/皇家/.test(p.b)&&n.ing&&!n.ing.some(x=>/牛磺酸/.test(x)))F.push({lv:1,t:'官網未列牛磺酸含量'});
  else if(a.tauD==null&&n.full&&!n.ing.some(x=>/牛磺酸/.test(x)))F.push({lv:4,t:'找不到牛磺酸來源'});
  if(kit.length&&n.stage&&n.stage==='adult')F.push({lv:4,t:'未標示適合幼貓'+kn});
  if(kit.length&&n.stage==null)F.push({lv:4,t:'未標示 AAFCO 適用階段，不確定適合幼貓'+kn});
