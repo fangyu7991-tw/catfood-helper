@@ -28,3 +28,12 @@
 - 兩週內看不到售價的規格不顯示；整款都看不到，網站標「近兩週 momo 沒有售價」且不列入推薦。
 - 與過去 90 天的中位數相差 10% 以上，標「便宜／貴 X%」（只有一份舊快照時，直接跟那天比）。
 - 快照筆數不到前次的六成時，程式會停下來、不更新網站。
+
+## 多口味的呈現（網站）
+- 同一款（同一個網站品項 id）只有一張卡片，卡片會寫「另有 A、B 口味；此處營養成分以「X」口味呈現」。
+- X 取 momo 商品頁選項的第一個（預設）；該口味還沒有成分時，依序取下一個有成分的口味。
+- `flavors.json`：品項 id → `{src, date, options, others, unit, complete}`。`options` 依 momo 選項順序，名稱要和 `ingredients/` 的 `flavor` 完全相同才對得上。
+  - `src`: `momo`（實際讀到選項）／`title`（momo 品名列出的順序）／`channel`（只從其他通路知道有哪些口味，順序未知）。
+- 只有 `src: "momo"` 且第一個選項有成分時，網站才會寫「momo 預設選項」。
+- 改完 `flavors.json` 或 `ingredients/` 後，要重跑：`node scripts/export_site.js /tmp/site.json && python3 scripts/merge_nut.py /tmp/site.json`。
+- 每週排程新查到的成分先標 `"review": "pending"`，合併時會略過；確認後拿掉這個欄位再重跑。

@@ -1,4 +1,5 @@
 # 把 data/ingredients/*.json 的口味成分併到網站：寫入 public/index.html 的 NUTGEN 區塊
+# 用法：node scripts/export_site.js /tmp/site.json && python3 scripts/merge_nut.py /tmp/site.json
 import json,re,sys,glob
 site=json.load(open(sys.argv[1]))   # node 匯出的 PR/NUT 清單
 HTML='public/index.html'
@@ -26,9 +27,11 @@ def me(ga,wet=False):
     ash=ga.get('ash',2 if wet else 7); nfe=max(0,100-ga['p']-ga['f']-ga.get('fi',0)-ga.get('m',10)-ash)
     return round(10*(3.5*ga['p']+8.5*ga['f']+3.5*nfe))
 by={}
+try: FL=json.load(open('data/flavors.json',encoding='utf-8'))
+except FileNotFoundError: FL={}
 miss=[]
 for r in recs:
-    if r.get('status')=='unverified': continue
+    if r.get('status')=='unverified' or r.get('review')=='pending': continue
     if not r.get('ga') and not r.get('kcal_kg'): continue
     ids=[i for i in finds(r) if i not in have]
     if not ids: miss.append((r['brand'],r['line'])); continue
@@ -49,7 +52,19 @@ for sid,rs in by.items():
         return {'nut':nut,'set':s,'flavor':r.get('flavor')}
     fl=[one(r) for r in rs]
     keep=any(r.get('keep_other') for r in rs) or any(r.get('status')=='unverified' and sid in finds(r) for r in recs)
-    out.append({'id':sid,'fl':fl,'keep':keep})
+    item={'id':sid,'fl':fl[:1]}
+    if len(fl)>1 or keep:
+        # 同一款只留一張卡：依 momo 選項順序，取第一個查得到成分的口味
+        c=FL.get(sid,{}); op=c.get('options',[]); names=[f['flavor'] for f in fl]
+        rank=lambda f:(f['nut'] is None, op.index(f['flavor']) if f['flavor'] in op else 999, names.index(f['flavor']))
+        one_=min(fl,key=rank)
+        rest=[x for x in dict.fromkeys(op+names+c.get('others',[])) if x!=one_['flavor']]
+        item['fl']=[one_]; item['v']={'f':one_['flavor'],'o':rest,'u':c.get('unit','口味')}
+        if not (c.get('src') in('momo','title') or c.get('complete')): item['v']['more']=1
+        if c.get('src')=='momo' and op:
+            if op[0]==one_['flavor']: item['v']['d']=1
+            else: print('momo 預設口味還沒有成分：',sid,op[0],'→ 改用',one_['flavor'])
+    out.append(item)
 blk='// NUTGEN:BEGIN 由 scripts/merge_nut.py 產生，請勿手改\nconst NUTGEN='+json.dumps(out,ensure_ascii=False,separators=(',',':'))+';\n// NUTGEN:END'
 h=open(HTML,encoding='utf-8').read()
 if '// NUTGEN:BEGIN' in h: h=re.sub(r'// NUTGEN:BEGIN[\s\S]*?// NUTGEN:END',lambda m:blk,h)
