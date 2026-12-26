@@ -2,7 +2,7 @@
 import json,re,sys,glob
 site=json.load(open(sys.argv[1]))   # node 匯出的 PR/NUT 清單
 HTML='public/index.html'
-recs=[r for f in sorted(glob.glob('data/ingredients/*.json')) for r in json.load(open(f,encoding='utf-8'))]
+recs=[r for f in sorted(glob.glob('data/ingredients/*.json')) for d in [json.load(open(f,encoding='utf-8'))] for r in (d if isinstance(d,list) else [d])]
 PR=site['PR']; have=set(site['NUT'])
 def finds(r):
     if r.get('site_ids'): return [i for i in r['site_ids'] if any(p['id']==i for p in PR)]
@@ -36,7 +36,7 @@ for r in recs:
 out=[]
 for sid,rs in by.items():
     def one(r):
-        st={'kitten':'growth'}.get(r.get('stage'),r.get('stage') or 'all')
+        st=None if 'stage' in r and r['stage'] is None and r.get('keep_other') else {'kitten':'growth'}.get(r.get('stage'),r.get('stage') or 'all')
         if not r.get('ga'): return {'nut':None,'set':({'k100':round(r['kcal_kg']/10,1)} if r.get('f')=='wet' else {'kcal':r['kcal_kg']})|{'ks':'o'},'flavor':r.get('flavor')}
         nut={'t':'t' if ('皇家' in r['brand'] or 'Hill' in r['brand']) else 'g','stage':st,'ga':r['ga'],'src':r['sources'][0]['url'] if r['sources'] else ''}
         if r.get('ingredients'): nut['ing']=r['ingredients']
@@ -48,7 +48,7 @@ for sid,rs in by.items():
         if r.get('light'): s['light']=1
         return {'nut':nut,'set':s,'flavor':r.get('flavor')}
     fl=[one(r) for r in rs]
-    keep=any(r.get('status')=='unverified' and sid in finds(r) for r in recs)
+    keep=any(r.get('keep_other') for r in rs) or any(r.get('status')=='unverified' and sid in finds(r) for r in recs)
     out.append({'id':sid,'fl':fl,'keep':keep})
 blk='// NUTGEN:BEGIN 由 scripts/merge_nut.py 產生，請勿手改\nconst NUTGEN='+json.dumps(out,ensure_ascii=False,separators=(',',':'))+';\n// NUTGEN:END'
 h=open(HTML,encoding='utf-8').read()
