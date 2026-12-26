@@ -16,7 +16,8 @@
         const d = new DOMParser().parseFromString(h, 'text/html');
         for (const s of d.querySelectorAll('script[type="application/ld+json"]')) {
           let j; try { j = JSON.parse(s.textContent); } catch { continue; }
-          const list = [].concat(j).find(x => x && x['@type'] === 'ItemList');
+          // 2026-12 起 momo 把 ItemList 包在 WebPage 的 @graph 裡；兩種結構都支援
+          const list = [].concat(j).flatMap(x => [x].concat((x && x['@graph']) || [])).find(x => x && x['@type'] === 'ItemList');
           if (!list) continue;
           for (const el of list.itemListElement || []) {
             const it = el.item || el; rank++;

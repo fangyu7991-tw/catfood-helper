@@ -1,0 +1,35 @@
+{
+ "brand": "汪喵星球",
+ "line": "95%貓咪鮮食主食餐包 130g",
+ "flavor": "鰹魚佐蔓越莓（鰹魚燒）",
+ "protein_source": "鰹魚、雞肉",
+ "ingredients": [
+  "鰹魚",
+  "雞腿與雞胸肉",
+  "雞肝",
+  "地瓜",
+  "紅蘿蔔",
+  "季節時蔬",
+  "蔓越莓",
+  "巴西利",
+  "魚油",
+  "維生素",
+  "礦物質",
+  "牛磺酸"
+ ],
+ "ga": null,
+ "kcal_kg": null,
+ "sources": [
+  {
+   "url": "https://www.bonebone.com.tw/products/%E6%B1%AA%E5%96%B5%E6%98%9F%E7%90%83-95%E8%B2%93%E5%92%AA%E4%B8%BB%E9%A3%9F%E9%A4%90%E5%8C%85-%E9%B0%B9%E9%AD%9A%E8%94%93%E8%B6%8A%E8%8E%93-130g-%E9%B0%B9%E9%AD%9A%E7%87%92-%E9%AE%AE%E9%A3%9F%E5%8C%85-4710345541750",
+   "date": "2026-12-26"
+  },
+  {
+   "url": "https://www.dogcatstar.com/product/catfreshfood/",
+   "date": "2026-12-26"
+  }
+ ],
+ "status": "unverified",
+ "note": "成分來自通路商品描述，無保證分析值與熱量。官網目前口味為「土雞佐薑黃」「鰹魚雞佐時蔬」（皆售完），官網頁無營養標示；不確定是否與本口味同配方。燉鴨肉口味通路標示停產，未建檔。",
+ "kcal": null
+}

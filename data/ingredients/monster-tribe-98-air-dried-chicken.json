@@ -1,0 +1,51 @@
+{
+ "brand": "怪獸部落",
+ "line": "98%慢烘乾燥鮮肉主食糧",
+ "flavor": "雞肉",
+ "protein_source": "雞肉",
+ "ingredients": [
+  "雞胸肉",
+  "雞腿肉",
+  "雞肝",
+  "雞油",
+  "雞蛋",
+  "黃金蜆",
+  "桑葚葉",
+  "洋車前子膳食纖維",
+  "磷酸鈣",
+  "碳酸鈣",
+  "酵母萃取物",
+  "雞肉水解蛋白",
+  "牛磺酸",
+  "維生素B群",
+  "維生素E",
+  "魚油",
+  "綜合礦物質"
+ ],
+ "ga": {
+  "p": 57.5,
+  "f": 24.0,
+  "m": 10.0,
+  "ash": 5.4,
+  "fi": 2.5,
+  "carb": 3.4,
+  "ca": 1.2,
+  "ph": 1.0,
+  "na": 0.4,
+  "mg": 0.1,
+  "taurine": 0.5
+ },
+ "kcal_kg": 4180,
+ "sources": [
+  {
+   "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=7731619",
+   "date": "2026-12-26"
+  }
+ ],
+ "status": "verified",
+ "note": "momo 描述圖 expertimg 14.jpg，標示「新配方」。數值以每 100g 計。",
+ "kcal": {
+  "value": 4180,
+  "unit": "kcal/kg"
+ }
+}

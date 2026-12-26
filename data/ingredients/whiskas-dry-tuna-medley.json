@@ -1,0 +1,27 @@
+{
+ "brand": "Whiskas 偉嘉",
+ "line": "貓乾糧",
+ "flavor": "鮪魚總匯",
+ "protein_source": null,
+ "ingredients": null,
+ "ga": {
+  "p": 30,
+  "f": 10,
+  "m": 12,
+  "fi_dietary": 5
+ },
+ "kcal_kg": null,
+ "sources": [
+  {
+   "url": "https://pxbox.es.pxmart.com.tw/product/6359",
+   "date": "2026-12-26"
+  },
+  {
+   "url": "https://pxbox.es.pxmart.com.tw/product/6391",
+   "date": "2026-12-26"
+  }
+ ],
+ "status": "unverified",
+ "note": "momo 頁文字無標示；全聯頁只有蛋白≥30%、脂肪≥10%、水分≤12%、膳食纖維≤5%，無成分表、灰分、鈣磷、熱量。官網、其他電商（etipets、寶娜拉無法讀取）與包裝圖未查到完整標示。",
+ "kcal": null
+}

@@ -1,0 +1,49 @@
+{
+ "brand": "怪獸部落",
+ "line": "98%慢烘乾燥鮮肉主食糧",
+ "flavor": "竹筴魚",
+ "protein_source": "竹筴魚、雞肉",
+ "ingredients": [
+  "竹筴魚",
+  "雞胸肉",
+  "雞腿肉",
+  "雞肝",
+  "黃金蜆",
+  "桑葚葉",
+  "洋車前子膳食纖維",
+  "磷酸鈣",
+  "碳酸鈣",
+  "酵母萃取物",
+  "牛磺酸",
+  "維生素B群",
+  "維生素E",
+  "魚油",
+  "綜合礦物質"
+ ],
+ "ga": {
+  "p": 56.7,
+  "f": 25.0,
+  "m": 10.0,
+  "ash": 6.0,
+  "fi": 1.1,
+  "carb": 2.3,
+  "ca": 1.0,
+  "ph": 0.9,
+  "na": 0.3,
+  "mg": 0.1,
+  "taurine": 0.4
+ },
+ "kcal_kg": 4150,
+ "sources": [
+  {
+   "url": "https://www.momoshop.com.tw/goods/GoodsDetail.jsp?i_code=7731619",
+   "date": "2026-12-26"
+  }
+ ],
+ "status": "unverified",
+ "note": "momo 描述圖（expertimg 15.jpg）數值完整，但圖中為舊版 LifeMON 包裝，而賣場規格圖標示「竹筴魚新配方」，新配方標示未查到，暫列 unverified。數值以每 100g 計。",
+ "kcal": {
+  "value": 4150,
+  "unit": "kcal/kg"
+ }
+}
