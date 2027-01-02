@@ -1,0 +1,42 @@
+{
+ "f": "wet",
+ "brand": "TAPAZO 特百滋",
+ "line": "主廚鮮肉派 80g",
+ "flavor": "鵪鶉燉雞",
+ "protein_source": "雞肉、鵪鶉肉、雞心、雞肝",
+ "ingredients": [
+  "雞肉",
+  "鵪鶉肉",
+  "雞心",
+  "雞肝",
+  "寒天",
+  "乾燥酵母",
+  "綜合胺基酸",
+  "維生素（A、B1、B2、菸鹼酸、泛酸、B6、葉酸、B12、C、D、E）",
+  "礦物質（鈣、磷、鎂、銅、鐵、鋅、鉻、錳、碘）",
+  "牛磺酸",
+  "甘露寡糖"
+ ],
+ "ga": {},
+ "me_pct": {
+  "p": 42.17,
+  "f": 51.58,
+  "c": 6.25
+ },
+ "ph_mg_per_100kcal": 154,
+ "kcal_kg": 1100,
+ "kcal": 1100,
+ "sources": [
+  {
+   "url": "https://crazypetter.com.tw/tapazo-cat-can/",
+   "date": "2027-01-02"
+  },
+  {
+   "url": "https://shop.tapazo.pet/SalePage/Index/9837536",
+   "date": "2027-01-02"
+  }
+ ],
+ "status": "unverified",
+ "review": "pending",
+ "note": "成分與熱量（110 kcal/100g）來自 2024 年品牌邀約的部落格文章，維生素／礦物質細項為摘要；官方商城頁詳情區未能讀出。缺保證分析值（粗蛋白、粗脂肪、粗纖維、水分、灰分、鈣、磷），只有熱量比。momo 商品頁因 Chrome 斷線未核對。"
+}
